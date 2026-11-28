@@ -130,7 +130,16 @@ IAEngineer-ColavitaEmiliano-M2P1/
   relación igual dan ~0.25, lo que importa es el orden relativo, no el valor absoluto.
 - Fase 1 (Conocer el corpus): **completada** (2026-11-28). Mapa del corpus (abajo), contrato de
   metadatos y `chunk_id` decididos, 37 preguntas candidatas revisadas.
-- Fase 2 (Chunking): pendiente de plan.
+- Fase 2 (Chunking): **implementada, falta decidir parámetros de fixed**. `ingest/chunking.py`
+  (`Chunk` Pydantic, `load_corpus`, `chunk_by_section`, `chunk_fixed`, `build_chunks(strategy,
+  **params)`, diagnósticos `split_lines` y `uncovered_text`). Conteo con tiktoken `cl100k_base`
+  (verificado con `encoding_for_model`); cortes en límite de palabra (un token suelto rompe tildes:
+  `'aci�n'`). `start_char`/`end_char` agregados al contrato para rastrear la cita y medir cobertura.
+  `scripts/ver_chunks.py` (leer a ojo) y `scripts/check_chunking.py` (32 checks OK).
+  Resultados: section = 18 chunks (87–170 tokens, 0 líneas partidas); fixed 80/20 = 36 chunks,
+  14 líneas partidas (ej. "Toda compra superior a USD 2000 … CFO" no queda entera en ningún chunk).
+  Líneas del corpus: 32 tokens promedio, máx. 57 → overlap < 57 parte oraciones. Barrido:
+  80/40 → 52 chunks/1 partida; 100/50 → 42/0; 150/40 → 20/0 (ya casi igual a section).
 
 ## Mapa del corpus (fase 1, usar en fases futuras)
 
