@@ -79,6 +79,15 @@ README.
   entrada; verificado en developers.openai.com el 2026-11-28). Mismo modelo para indexar y consultar.
 - Vector DB: Chroma local persistente en `data/index/` (no se versiona).
 - Python 3.12, venv + pip, versiones fijadas en `requirements.txt`.
+- **El corpus no se modifica** (lo exige el enunciado y la ingesta tiene que funcionar con los
+  documentos tal como llegan). Toda estructura extra (ids, slugs, numeración) se **deriva en código**
+  durante la ingesta.
+- Metadatos por chunk: `chunk_id`, `source`, `section`, `strategy`, `chunk_index`, `n_tokens`.
+- `chunk_id` = **documento + slug de sección + número** (opción B), ej.
+  `hr_policies.md#licencias-y-vacaciones#0`. Si un chunk de tamaño fijo cruza secciones, se usa la
+  sección donde **empieza**.
+- Golden dataset: borrador de la IA, revisado por el autor (37 candidatas revisadas y aceptadas).
+  Idea para la fase 6: etiquetar la **evidencia textual** y mapearla a chunks por estrategia.
 
 ## Estructura del repo prevista
 
@@ -119,11 +128,33 @@ IAEngineer-ColavitaEmiliano-M2P1/
   `scripts/hello_embeddings.py`: vectores de 1536 dims con norma ≈ 1 (**vienen normalizados**: la
   doc no lo dice, se verificó). Coseno A-B (sinónimos) 0.665 vs A-C (otro tema) 0.259: textos sin
   relación igual dan ~0.25, lo que importa es el orden relativo, no el valor absoluto.
-- Fase 1 (Conocer el corpus): pendiente de plan.
+- Fase 1 (Conocer el corpus): **completada** (2026-11-28). Mapa del corpus (abajo), contrato de
+  metadatos y `chunk_id` decididos, 37 preguntas candidatas revisadas.
+- Fase 2 (Chunking): pendiente de plan.
 
-## Observaciones del corpus (usar en fases futuras)
+## Mapa del corpus (fase 1, usar en fases futuras)
 
-- 3 documentos × 6 secciones `##` (+ un título `#` cada uno), ~8 KB en total. Por sección salen
-  18 chunks: **menos de los 20 mínimos** → la estrategia de tamaño fijo debe dar ≥20, o la de
-  sección debe subdividir.
-- Temas que cruzan documentos (ej. crédito de capacitación en HR y su rendición en Finance).
+- 3 documentos × 6 secciones `##` (+ un título `#` cada uno), ~8 KB, ~450 palabras por documento.
+  Secciones **muy cortas**: 41–84 palabras (~60–130 tokens). Por sección salen **18 chunks: menos
+  de los 20 mínimos** → la estrategia de tamaño fijo debe dar ≥20.
+- Encabezados **sin numeración** (el corpus de clase usa `## 3.1`; su regex no sirve acá).
+  Estructura interna: párrafos cortos; listas con `-` (Licencias, Beneficios, Reintegros) y una lista
+  numerada (pasos ante robo en IT › Equipos). Un corte por tamaño puede partir esas listas.
+- **Términos exactos** (BM25): ExpenseHub, #people-avisos, #nubbix-family, #it-ops, #it-help,
+  `it@nubbix.com`, CISO, CFO, VP, CUIT, IVA, MFA, VPN, GitHub/AWS/GCP/Jira, Google Authenticator,
+  1Password, MacBook Pro M2/M3, Dell XPS, Nubbix S.A., Performance Review. Montos: $45,000 (home
+  office), $20,000 (cumpleaños), $25,000 (comidas), USD 500 (capacitación), USD 200/2000 (compras).
+- **Cruces**: capacitación (hr › Beneficios ↔ finance › Capacitación ↔ finance › Compras si supera
+  USD 500); equipo dañado/robado en viaje (it › Equipos ↔ it › Soporte ↔ finance › Reintegro);
+  sueldo/recibo (finance › Haberes ↔ hr › Home Office ↔ finance › Bonos ↔ hr › Enfermedad); trabajo
+  desde el exterior (hr › Home Office ↔ it › VPN en Wi-Fi público); Google Drive (it › datos de
+  clientes vs finance › comprobantes).
+- **Distractores**: "48 horas" (denuncia policial IT vs certificado médico HR); "90 días"
+  (contraseñas vs backups, misma sección vecina); "24 horas" (SLA consultas vs baja de accesos);
+  "14/15 días" (vacaciones, remoto en el exterior, anticipación, nacimiento); "10" (matrimonio vs
+  días de estudio); 4 canales de Slack; 4 esquemas de aprobación (Tech Lead+CISO, Manager+VP, CFO,
+  Manager+Gerencia de People).
+- **Huecos** (fuera de alcance): aguinaldo (trampa: bonos en junio/diciembre), licencia de la
+  persona gestante (solo se cubre al no gestante), vacaciones con menos de 6 meses, horario,
+  coberturas específicas de la prepaga.
+- Preguntas candidatas: `evals/preguntas_candidatas.md` (37, a revisar por el autor).
