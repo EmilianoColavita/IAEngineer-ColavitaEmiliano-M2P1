@@ -140,6 +140,25 @@ IAEngineer-ColavitaEmiliano-M2P1/
   14 líneas partidas (ej. "Toda compra superior a USD 2000 … CFO" no queda entera en ningún chunk).
   Líneas del corpus: 32 tokens promedio, máx. 57 → overlap < 57 parte oraciones. Barrido:
   80/40 → 52 chunks/1 partida; 100/50 → 42/0; 150/40 → 20/0 (ya casi igual a section).
+  **Decidido: fixed = 80/20 por defecto; 100/50 se mide como variante en la fase 7.**
+- Fase 3 (Ingesta): **completada** (2026-11-28). `src/embeddings.py` (`embed`, `embedding_model`,
+  precios), `src/vectorstore.py` (`VectorStore(strategy)`: `rebuild`, `search` → score = 1 −
+  distancia, `all_chunks`, `check_model`; colecciones `nubbix_section` / `nubbix_fixed`, coseno,
+  `embedding_function=None` → Chroma no puede embeddear por su cuenta; metadatos del índice con
+  modelo, dims y params), `ingest/ingest.py` (`--strategy section|fixed|all`, borra y reconstruye),
+  `scripts/buscar.py` (solo vectorial), `scripts/check_vectorstore.py` (14 checks OK, incluye otro
+  proceso leyendo de disco). Reintentos: los del SDK por ahora (se unifica en fase 4).
+  Ingesta real: section 18 chunks/2375 tokens, fixed 36/2797 tokens (el overlap se paga), total
+  USD 0.0001. Borrar `data/index/` + re-ingestar → búsqueda idéntica.
+  **Hallazgos de las búsquedas vectoriales** (usar en fases 5-8):
+  - "#it-ops": la vectorial FALLA en las dos estrategias (trae Soporte/#it-help; el chunk correcto,
+    Equipos, sale 3.º en section y fuera del top-3 en fixed) → caso estrella para BM25 (fase 5).
+  - "sueldo" en fixed: el 1.º (`...haberes#0`) empieza en "mediante transferencia…" y NO tiene el
+    dato; "último día hábil" quedó en `...compras#1` (id de la sección donde empieza) → etiquetar
+    el golden por evidencia textual, no por sección.
+  - "USD 2500" en fixed: hacen falta 2 chunks (#0 sin CFO, #1 sin "superior") → recall@1 bajo.
+  - "aguinaldo" (fuera de alcance) saca 0.52, más que respuestas reales (0.49 en USD 2500) → no
+    hay umbral de score que sirva para el rechazo honesto.
 
 ## Mapa del corpus (fase 1, usar en fases futuras)
 
