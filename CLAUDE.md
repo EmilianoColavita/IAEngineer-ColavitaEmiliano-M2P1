@@ -1,0 +1,129 @@
+# Nubbix Assist — Proyecto Integrador Módulo 2 (curso AI Engineer)
+
+## Quién soy y cómo quiero que me ayudes
+
+Soy Emiliano, desarrollador junior en IA (vengo de desarrollo web/backend). Este es el **segundo
+trabajo entregable** del curso de AI Engineer (el primero fue Nubbix Triage, M1P1). El objetivo es
+que yo aprenda a construirlo.
+
+Reglas de trabajo (importantes):
+
+- Antes de escribir código, explicame el concepto y los criterios.
+- Cuando revises, señalá errores y mejoras explicando el **por qué**.
+- Dame pistas antes que soluciones. Preguntas para pensar son bienvenidas.
+- Boilerplate trivial (por ejemplo, contenido de `.gitignore`) podés sugerirlo si te lo pido.
+- Respondé en español rioplatense.
+- Avanzamos **paso a paso, una fase a la vez**. No adelantes fases futuras salvo que te pregunte.
+- **Al empezar cada fase**, antes de escribir código: explicame de qué trata la fase y presentame
+  el plan de desarrollo (qué archivos, qué decisiones, cómo se prueba). Esperá mi OK para codear.
+  Al terminarla, resumí qué se hizo en cada archivo y cómo se verificó.
+- Si consultás algo de una API/SDK que pudo haber cambiado (nombres de modelos, precios,
+  firmas del SDK), verificalo en la documentación oficial en vez de asumirlo.
+- **Los commits y los push los hago yo, siempre.** Al cerrar una fase, sugerime qué incluir y un
+  mensaje de commit, pero no ejecutes `git commit` ni `git push`.
+
+El enunciado completo está en `M2P1.md` (raíz del repo, **fuera de git**). Leelo si necesitás el
+detalle de un requisito.
+
+Referencia de clase: `..\Modulo_dos_ai_engineer-master\` (track OrbitAir del instructor). Solo se
+publica `starter/` (funciones clave vacías). Sirve para alinear técnicas y nombres con lo visto en
+clase, **no para copiar**: el corpus es otro.
+
+## Qué hay que construir
+
+**Nubbix Assist**: chatbot de conocimiento interno (RAG) que responde preguntas de empleados a partir
+de 3 documentos (`data/corpus/`: `hr_policies.md`, `it_manual.md`, `finance_processes.md`) y **cita
+siempre los chunks que usó**. Salida JSON:
+
+```json
+{"user_question": "...", "system_answer": "... [finance_processes.md_0]",
+ "chunks_related": [{"chunk_id": "finance_processes.md_0", "source": "finance_processes.md",
+                     "content": "...", "score": 0.87}]}
+```
+
+Dos procesos separados: **ingesta** (corpus → chunks → embeddings → Chroma persistido, un comando por
+estrategia) y **consulta** (pregunta → búsqueda híbrida → LLM con solo esos chunks → JSON con citas).
+
+### Requisitos obligatorios
+
+- Ingesta reproducible por comando; estrategia de chunking **por parámetro**; las dos estrategias
+  implementadas; ≥20 chunks con al menos una. Metadatos por chunk: documento, sección, estrategia.
+- Chroma local persistente, **una colección por estrategia**. Consultar no re-indexa.
+- Búsqueda **híbrida** (léxica + vectorial) con método de combinación documentado (ej. RRF).
+- Generación con LLM usando **solo** los chunks recuperados, con citas rastreables.
+- Prompts de generación y de juez en `prompts/*.yaml`.
+- `evals/dataset.jsonl`: ≥25 preguntas con chunks esperados etiquetados **por estrategia**; incluir
+  sinónimos, cruces entre documentos, distractores cercanos.
+- `evals/runner.py` (script, no pytest): retrieval (precision/recall, + hit rate y MRR) y generación
+  (groundedness, LLM-as-judge) **por separado**, para cada estrategia, mismo dataset y mismo top_k.
+- README con setup, ejemplo de comando + JSON, corpus, **tabla comparativa de chunking + decisión**,
+  resultados de evals, decisiones técnicas (modelo de embeddings, dimensiones, métrica de distancia,
+  vector DB, método híbrido), limitaciones.
+- `.env.example` + `requirements.txt`. **Nunca credenciales en el código ni en el repo.**
+
+### Bonus / extra credits
+
+- Bonus: rechazo honesto (preguntas fuera de alcance en el dataset + métrica en el runner + ejemplo).
+- Extra: re-ranking con cross-encoder (delta + latencia), query rewriting / multi-query, UI mínima.
+
+### Evaluación
+
+Rúbrica Excelente/Satisfactorio/Insuficiente; aprobación 70/100. Categorías: ingesta y
+reproducibilidad, estrategia de chunking, calidad del retrieval, groundedness y respuestas, código y
+README.
+
+## Decisiones tomadas
+
+- Se reutilizan piezas del M1 (cliente LLM con backoff, métricas de costo), adaptadas.
+- Embeddings: OpenAI `text-embedding-3-small` (1536 dims, USD 0.02/1M tokens, máx. 8192 tokens por
+  entrada; verificado en developers.openai.com el 2026-11-28). Mismo modelo para indexar y consultar.
+- Vector DB: Chroma local persistente en `data/index/` (no se versiona).
+- Python 3.12, venv + pip, versiones fijadas en `requirements.txt`.
+
+## Estructura del repo prevista
+
+```text
+IAEngineer-ColavitaEmiliano-M2P1/
+├── CLAUDE.md
+├── README.md
+├── .env.example · requirements.txt · .gitignore
+├── data/
+│   ├── corpus/          # los 3 .md, sin modificar
+│   └── index/           # Chroma persistido (generado, no versionado)
+├── ingest/              # ingest.py, chunking.py
+├── src/                 # consulta: retriever (vectorial, BM25, RRF), generación, CLI
+├── prompts/             # generación y juez (YAML)
+├── evals/               # dataset.jsonl, runner.py
+├── scripts/             # pruebas de humo y checks sin API
+└── docs/ai-usage.md
+```
+
+## Plan por fases
+
+0. Setup: estructura, git, venv, `.env`, prueba de humo de embeddings.
+1. Conocer el corpus y definir los metadatos de cada chunk.
+2. Chunking: dos estrategias (tamaño fijo con overlap vs por encabezados); leer los chunks a ojo.
+3. Ingesta: embeddings + Chroma, una colección por estrategia, un comando.
+4. Flujo mínimo: búsqueda vectorial → LLM → JSON validado con citas.
+5. Búsqueda híbrida: BM25 + RRF, con casos donde cada buscador rescata al otro.
+6. Golden dataset (≥25, chunks esperados por estrategia). Se arma desde la fase 1.
+7. Evals de retrieval → comparación de chunking y decisión.
+8. Generación + juez de groundedness (YAML) + rechazo honesto (bonus).
+9. Extra opcional (re-ranking, con delta medido).
+10. Cierre: README, ai-usage, ingesta desde cero en un clon limpio, push.
+
+## Estado actual
+
+- Fase 0 (Setup): **completada** (2026-11-28). venv Python 3.12, deps fijadas, Chroma 1.5.9 probado
+  (persistente; nombres de colección de ≥3 caracteres; `query` devuelve **distancia** = 1 − coseno).
+  `scripts/hello_embeddings.py`: vectores de 1536 dims con norma ≈ 1 (**vienen normalizados**: la
+  doc no lo dice, se verificó). Coseno A-B (sinónimos) 0.665 vs A-C (otro tema) 0.259: textos sin
+  relación igual dan ~0.25, lo que importa es el orden relativo, no el valor absoluto.
+- Fase 1 (Conocer el corpus): pendiente de plan.
+
+## Observaciones del corpus (usar en fases futuras)
+
+- 3 documentos × 6 secciones `##` (+ un título `#` cada uno), ~8 KB en total. Por sección salen
+  18 chunks: **menos de los 20 mínimos** → la estrategia de tamaño fijo debe dar ≥20, o la de
+  sección debe subdividir.
+- Temas que cruzan documentos (ej. crédito de capacitación en HR y su rendición en Finance).

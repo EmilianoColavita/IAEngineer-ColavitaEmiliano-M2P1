@@ -1,0 +1,17 @@
+# Credenciales: NUNCA al repo
+.env
+
+# Entorno y caches de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Índice persistido de Chroma: lo genera la ingesta (python -m ingest.ingest), no se versiona
+data/index/
+
+# Enunciado del curso (material de Henry, queda fuera del repo)
+M2P1.md
+
+# Editor / herramientas locales
+.vscode/
+.claude/
