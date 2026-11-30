@@ -159,6 +159,30 @@ IAEngineer-ColavitaEmiliano-M2P1/
   - "USD 2500" en fixed: hacen falta 2 chunks (#0 sin CFO, #1 sin "superior") → recall@1 bajo.
   - "aguinaldo" (fuera de alcance) saca 0.52, más que respuestas reales (0.49 en USD 2500) → no
     hay umbral de score que sirva para el rechazo honesto.
+- **Fases 4 a 10: completadas en una sola sesión** (2026-11-29/30), a pedido del autor por la fecha de
+  entrega, con las decisiones recomendadas (listadas en `docs/ai-usage.md` para su revisión).
+  - Modelos (verificados 2026-11-29): `gpt-5.4-nano` figura **Deprecated** → generación con
+    `gpt-5.4-mini` (0.75/4.50, acepta temperature=0); juez `gpt-6-luna` (0.10/0.50, NO acepta
+    temperature → reasoning effort "low"), otra familia que el generador.
+  - Fase 4: `src/llm.py` (del M1: `LLMProvider`, OpenAI, errores, `call_with_backoff`; + json_schema
+    y reasoning_effort), `src/metrics.py`, `src/prompts.py`, `src/schema.py` (`AssistantResponse`,
+    `ChunkRef`, `LLMAnswer`), `src/rag.py` (`answer_question`: valida citas ⊆ recuperados, retry con
+    feedback, rechazo con texto fijo, métricas en finally), `src/main.py`, `prompts/generation_v1.yaml`.
+  - Fase 5: `src/bm25.py` (a mano), `src/retriever.py` (vector / bm25 / hybrid con RRF k=60, 20
+    candidatos). Índice extra `fixed_large` (100/50) en `INDEXES` de `ingest/chunking.py`.
+  - Fase 6: `evals/dataset.jsonl` (39: las 37 revisadas; F3/F5 → tipo "parcial" P1/P2; +2 fuera de
+    alcance nuevas F5/F6, **a revisar por el autor**) con `evidence` textual; `evals/dataset.py`
+    deriva `expected_chunks` por índice (`--label`).
+  - Fase 7: `evals/metrics.py`, `evals/runner.py --stage retrieval`. section gana en todo k
+    (hit@1 0.879 vs 0.727; MRR@5 0.925 vs 0.849). Híbrida: recall@5 1.0 vs 0.97 de la vectorial
+    (rescata C1 y C6, cruces), pero MRR menor (BM25 baja sinónimos S5/S7). **Default: section, hybrid, k=5.**
+  - Fase 8: `evals/judge.py`, `prompts/judge_*_v1.yaml`, `--stage generation`. section:
+    groundedness 0.990, correctas 91%; fixed 0.953, 85% (X7/C6: citó chunks con oración partida).
+    0 fallas de retrieval. Rechazo exacto section 67% / fixed 100%; sin inventar 100% en ambas.
+    P2 rechaza en vez de responder la parte que hay. C2: juez discutible. Costo ~USD 0.11.
+  - Fase 9 (extra): no se hizo re-ranking (por tiempo), documentado.
+  - Fase 10: README completo, `docs/ai-usage.md`, checks `check_retrieval` y `check_rag`, prueba
+    desde copia limpia.
 
 ## Mapa del corpus (fase 1, usar en fases futuras)
 

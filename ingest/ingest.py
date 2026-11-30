@@ -3,7 +3,8 @@
 Uso, desde la raíz del repo:
     python -m ingest.ingest --strategy section
     python -m ingest.ingest --strategy fixed
-    python -m ingest.ingest --strategy all          # las dos
+    python -m ingest.ingest --strategy fixed_large   # variante de fixed (100/50), medida en evals
+    python -m ingest.ingest --strategy all           # las tres
 
 Cada corrida BORRA y reconstruye la colección de esa estrategia (nunca quedan chunks viejos).
 La consulta solo lee el índice: no hace falta volver a correr esto salvo que cambie el corpus,
@@ -17,29 +18,23 @@ from datetime import datetime, timezone
 
 from dotenv import load_dotenv
 
-from ingest.chunking import (
-    FIXED_OVERLAP, FIXED_SIZE, SECTION_MAX_TOKENS, STRATEGIES, build_chunks, load_corpus,
-)
+from ingest.chunking import INDEXES, build_index_chunks, load_corpus
 from src.embeddings import embed, embedding_model
 from src.vectorstore import VectorStore
 
-# Parámetros de cada estrategia: se pasan a build_chunks y quedan registrados en el índice.
-PARAMS = {
-    "section": {"max_tokens": SECTION_MAX_TOKENS},
-    "fixed": {"size": FIXED_SIZE, "overlap": FIXED_OVERLAP},
-}
 
-
-def ingest(strategy: str) -> dict:
-    """Construye el índice de una estrategia y devuelve un resumen de lo que hizo."""
+def ingest(index: str) -> dict:
+    """Construye el índice `index` (ver INDEXES) y devuelve un resumen de lo que hizo."""
     t0 = time.perf_counter()
     docs = load_corpus()
-    chunks = build_chunks(strategy, docs, **PARAMS[strategy])
+    chunks = build_index_chunks(index, docs)
     result = embed([c.content for c in chunks], model=embedding_model())
 
+    strategy, params = INDEXES[index]
     info = {
+        "index": index,
         "strategy": strategy,
-        "params": ", ".join(f"{k}={v}" for k, v in PARAMS[strategy].items()),
+        "params": ", ".join(f"{k}={v}" for k, v in params.items()),
         "embedding_model": result.model,
         "dimensions": result.dimensions,
         "distance": "cosine",
@@ -47,7 +42,7 @@ def ingest(strategy: str) -> dict:
         "n_documents": len(docs),
         "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
-    store = VectorStore(strategy)
+    store = VectorStore(index)
     store.rebuild(chunks, result.vectors, info)
 
     return {**info, "stored": store.count(), "tokens": result.tokens,
@@ -57,16 +52,16 @@ def ingest(strategy: str) -> dict:
 def main() -> int:
     load_dotenv()
     parser = argparse.ArgumentParser(description="Construye el índice vectorial de una estrategia.")
-    parser.add_argument("--strategy", required=True, choices=[*STRATEGIES, "all"])
+    parser.add_argument("--strategy", required=True, choices=[*INDEXES, "all"])
     args = parser.parse_args()
 
-    strategies = STRATEGIES if args.strategy == "all" else (args.strategy,)
-    for s in strategies:
-        r = ingest(s)
-        print(f"[{s}] {r['n_documents']} documentos → {r['n_chunks']} chunks ({r['params']})")
+    for index in INDEXES if args.strategy == "all" else (args.strategy,):
+        r = ingest(index)
+        print(f"[{index}] {r['n_documents']} documentos → {r['n_chunks']} chunks "
+              f"({r['strategy']}: {r['params']})")
         print(f"      embeddings: {r['embedding_model']}, {r['dimensions']} dims, "
               f"{r['tokens']} tokens, USD {r['cost_usd']:.6f}")
-        print(f"      Chroma: colección {VectorStore(s).name}, {r['stored']} registros, "
+        print(f"      Chroma: colección {VectorStore(index).name}, {r['stored']} registros, "
               f"distancia {r['distance']}  ·  {r['seconds']} s")
         if r["stored"] != r["n_chunks"]:
             print(f"ERROR: se guardaron {r['stored']} de {r['n_chunks']} chunks", file=sys.stderr)

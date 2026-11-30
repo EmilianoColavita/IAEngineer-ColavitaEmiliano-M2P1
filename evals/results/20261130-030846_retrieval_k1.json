@@ -1,0 +1,5095 @@
+{
+  "meta": {
+    "dataset": 39,
+    "k": 1,
+    "prompt": "generation_v1",
+    "rrf_k": 60,
+    "candidates": 20,
+    "started_at": "2026-11-30T03:08:44+00:00",
+    "seconds": 2.8
+  },
+  "retrieval": {
+    "section": {
+      "vector": {
+        "summary": {
+          "precision": 0.939,
+          "recall": 0.828,
+          "evidence_recall": 0.828,
+          "hit": 0.939,
+          "mrr": 0.939
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 1.0,
+            "recall": 0.472,
+            "evidence_recall": 0.472,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "directa": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "distractor": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "parcial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "sinonimo": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "evidence_recall": 0.875,
+            "hit": 0.875,
+            "mrr": 0.875
+          },
+          "termino_exacto": {
+            "precision": 0.75,
+            "recall": 0.625,
+            "evidence_recall": 0.625,
+            "hit": 0.75,
+            "mrr": 0.75
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.3333333333333333,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        ]
+      },
+      "bm25": {
+        "summary": {
+          "precision": 0.788,
+          "recall": 0.677,
+          "evidence_recall": 0.677,
+          "hit": 0.788,
+          "mrr": 0.788
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 1.0,
+            "recall": 0.472,
+            "evidence_recall": 0.472,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "directa": {
+            "precision": 0.833,
+            "recall": 0.833,
+            "evidence_recall": 0.833,
+            "hit": 0.833,
+            "mrr": 0.833
+          },
+          "distractor": {
+            "precision": 0.857,
+            "recall": 0.857,
+            "evidence_recall": 0.857,
+            "hit": 0.857,
+            "mrr": 0.857
+          },
+          "parcial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "sinonimo": {
+            "precision": 0.375,
+            "recall": 0.375,
+            "evidence_recall": 0.375,
+            "hit": 0.375,
+            "mrr": 0.375
+          },
+          "termino_exacto": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "evidence_recall": 0.875,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#beneficios#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.3333333333333333,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "precision": 0.879,
+          "recall": 0.768,
+          "evidence_recall": 0.768,
+          "hit": 0.879,
+          "mrr": 0.879
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 1.0,
+            "recall": 0.472,
+            "evidence_recall": 0.472,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "directa": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "distractor": {
+            "precision": 0.857,
+            "recall": 0.857,
+            "evidence_recall": 0.857,
+            "hit": 0.857,
+            "mrr": 0.857
+          },
+          "parcial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "sinonimo": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "evidence_recall": 0.75,
+            "hit": 0.75,
+            "mrr": 0.75
+          },
+          "termino_exacto": {
+            "precision": 0.75,
+            "recall": 0.625,
+            "evidence_recall": 0.625,
+            "hit": 0.75,
+            "mrr": 0.75
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.3333333333333333,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        ]
+      }
+    },
+    "fixed": {
+      "vector": {
+        "summary": {
+          "precision": 0.788,
+          "recall": 0.692,
+          "evidence_recall": 0.712,
+          "hit": 0.788,
+          "mrr": 0.788
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 0.833,
+            "recall": 0.389,
+            "evidence_recall": 0.417,
+            "hit": 0.833,
+            "mrr": 0.833
+          },
+          "directa": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "distractor": {
+            "precision": 0.857,
+            "recall": 0.786,
+            "evidence_recall": 0.857,
+            "hit": 0.857,
+            "mrr": 0.857
+          },
+          "parcial": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 0.5,
+            "mrr": 0.5
+          },
+          "sinonimo": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "evidence_recall": 0.75,
+            "hit": 0.75,
+            "mrr": 0.75
+          },
+          "termino_exacto": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 0.5,
+            "mrr": 0.5
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#2"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#bonos-y-compensacion-variable#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#2"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          }
+        ]
+      },
+      "bm25": {
+        "summary": {
+          "precision": 0.606,
+          "recall": 0.525,
+          "evidence_recall": 0.545,
+          "hit": 0.606,
+          "mrr": 0.606
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 0.667,
+            "recall": 0.306,
+            "evidence_recall": 0.333,
+            "hit": 0.667,
+            "mrr": 0.667
+          },
+          "directa": {
+            "precision": 0.833,
+            "recall": 0.833,
+            "evidence_recall": 0.833,
+            "hit": 0.833,
+            "mrr": 0.833
+          },
+          "distractor": {
+            "precision": 0.571,
+            "recall": 0.5,
+            "evidence_recall": 0.571,
+            "hit": 0.571,
+            "mrr": 0.571
+          },
+          "parcial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "sinonimo": {
+            "precision": 0.25,
+            "recall": 0.25,
+            "evidence_recall": 0.25,
+            "hit": 0.25,
+            "mrr": 0.25
+          },
+          "termino_exacto": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "evidence_recall": 0.75,
+            "hit": 0.75,
+            "mrr": 0.75
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#2"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#beneficios#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#2"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "precision": 0.727,
+          "recall": 0.631,
+          "evidence_recall": 0.652,
+          "hit": 0.727,
+          "mrr": 0.727
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 0.833,
+            "recall": 0.389,
+            "evidence_recall": 0.417,
+            "hit": 0.833,
+            "mrr": 0.833
+          },
+          "directa": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "distractor": {
+            "precision": 0.857,
+            "recall": 0.786,
+            "evidence_recall": 0.857,
+            "hit": 0.857,
+            "mrr": 0.857
+          },
+          "parcial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "sinonimo": {
+            "precision": 0.375,
+            "recall": 0.375,
+            "evidence_recall": 0.375,
+            "hit": 0.375,
+            "mrr": 0.375
+          },
+          "termino_exacto": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 0.5,
+            "mrr": 0.5
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#2"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+              "hr_policies.md#beneficios#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#bonos-y-compensacion-variable#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#2"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        ]
+      }
+    },
+    "fixed_large": {
+      "vector": {
+        "summary": {
+          "precision": 0.697,
+          "recall": 0.497,
+          "evidence_recall": 0.636,
+          "hit": 0.697,
+          "mrr": 0.697
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 0.5,
+            "recall": 0.181,
+            "evidence_recall": 0.25,
+            "hit": 0.5,
+            "mrr": 0.5
+          },
+          "directa": {
+            "precision": 1.0,
+            "recall": 0.667,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "distractor": {
+            "precision": 0.857,
+            "recall": 0.786,
+            "evidence_recall": 0.857,
+            "hit": 0.857,
+            "mrr": 0.857
+          },
+          "parcial": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 0.5,
+            "mrr": 0.5
+          },
+          "sinonimo": {
+            "precision": 0.625,
+            "recall": 0.438,
+            "evidence_recall": 0.625,
+            "hit": 0.625,
+            "mrr": 0.625
+          },
+          "termino_exacto": {
+            "precision": 0.5,
+            "recall": 0.333,
+            "evidence_recall": 0.375,
+            "hit": 0.5,
+            "mrr": 0.5
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#2",
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#1"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#3",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1",
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#2"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+              "it_manual.md#offboarding-y-baja-de-colaboradores#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1",
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#2",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#feriados-y-dias-no-laborables#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+              "hr_policies.md#feriados-y-dias-no-laborables#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#2"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#licencias-y-vacaciones#3"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+              "it_manual.md#seguridad-de-datos-y-backups#0",
+              "it_manual.md#seguridad-de-datos-y-backups#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.25,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#1"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          }
+        ]
+      },
+      "bm25": {
+        "summary": {
+          "precision": 0.667,
+          "recall": 0.449,
+          "evidence_recall": 0.586,
+          "hit": 0.667,
+          "mrr": 0.667
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 0.667,
+            "recall": 0.25,
+            "evidence_recall": 0.306,
+            "hit": 0.667,
+            "mrr": 0.667
+          },
+          "directa": {
+            "precision": 1.0,
+            "recall": 0.667,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "distractor": {
+            "precision": 0.571,
+            "recall": 0.5,
+            "evidence_recall": 0.571,
+            "hit": 0.571,
+            "mrr": 0.571
+          },
+          "parcial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "sinonimo": {
+            "precision": 0.375,
+            "recall": 0.188,
+            "evidence_recall": 0.375,
+            "hit": 0.375,
+            "mrr": 0.375
+          },
+          "termino_exacto": {
+            "precision": 0.75,
+            "recall": 0.583,
+            "evidence_recall": 0.625,
+            "hit": 0.75,
+            "mrr": 0.75
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#2"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#2",
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#3",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1",
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#1"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+              "it_manual.md#offboarding-y-baja-de-colaboradores#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1",
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#2"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#2",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#1"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#feriados-y-dias-no-laborables#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+              "hr_policies.md#feriados-y-dias-no-laborables#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.25,
+            "evidence_recall": 0.3333333333333333,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#licencias-y-vacaciones#3"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#3"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+              "it_manual.md#seguridad-de-datos-y-backups#0",
+              "it_manual.md#seguridad-de-datos-y-backups#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.25,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#1"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "precision": 0.697,
+          "recall": 0.503,
+          "evidence_recall": 0.636,
+          "hit": 0.697,
+          "mrr": 0.697
+        },
+        "by_type": {
+          "cruce": {
+            "precision": 0.5,
+            "recall": 0.208,
+            "evidence_recall": 0.25,
+            "hit": 0.5,
+            "mrr": 0.5
+          },
+          "directa": {
+            "precision": 1.0,
+            "recall": 0.667,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "distractor": {
+            "precision": 0.857,
+            "recall": 0.786,
+            "evidence_recall": 0.857,
+            "hit": 0.857,
+            "mrr": 0.857
+          },
+          "parcial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          "sinonimo": {
+            "precision": 0.5,
+            "recall": 0.312,
+            "evidence_recall": 0.5,
+            "hit": 0.5,
+            "mrr": 0.5
+          },
+          "termino_exacto": {
+            "precision": 0.5,
+            "recall": 0.333,
+            "evidence_recall": 0.375,
+            "hit": 0.5,
+            "mrr": 0.5
+          }
+        },
+        "cases": [
+          {
+            "id": "D1",
+            "type": "directa",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D2",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D3",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D4",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#2"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#2",
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D5",
+            "type": "directa",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#1"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "D6",
+            "type": "directa",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S1",
+            "type": "sinonimo",
+            "retrieved": [
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S2",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S3",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#3",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S4",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#1",
+              "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S5",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+              "it_manual.md#offboarding-y-baja-de-colaboradores#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S6",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "S7",
+            "type": "sinonimo",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "S8",
+            "type": "sinonimo",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1",
+              "hr_policies.md#licencias-y-vacaciones#2"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E1",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E2",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#2",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "E3",
+            "type": "termino_exacto",
+            "retrieved": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#0"
+            ],
+            "expected": [
+              "it_manual.md#solicitud-de-accesos-y-permisos#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "E4",
+            "type": "termino_exacto",
+            "retrieved": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "expected": [
+              "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C1",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+              "hr_policies.md#feriados-y-dias-no-laborables#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C2",
+            "type": "cruce",
+            "retrieved": [
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+            ],
+            "expected": [
+              "finance_processes.md#reintegro-de-gastos-y-viaticos#3",
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+              "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+              "hr_policies.md#feriados-y-dias-no-laborables#1"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C3",
+            "type": "cruce",
+            "retrieved": [
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "C4",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "expected": [
+              "finance_processes.md#bonos-y-compensacion-variable#0",
+              "hr_policies.md#licencias-y-vacaciones#3"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C5",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#3"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+              "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "C6",
+            "type": "cruce",
+            "retrieved": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+            ],
+            "expected": [
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+              "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+              "it_manual.md#seguridad-de-datos-y-backups#0",
+              "it_manual.md#seguridad-de-datos-y-backups#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.25,
+            "evidence_recall": 0.5,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X1",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X2",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X3",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0"
+            ],
+            "expected": [
+              "it_manual.md#equipos-de-trabajo-y-hardware#0",
+              "it_manual.md#equipos-de-trabajo-y-hardware#1"
+            ],
+            "precision": 1.0,
+            "recall": 0.5,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X4",
+            "type": "distractor",
+            "retrieved": [
+              "it_manual.md#politicas-de-contrasenas-y-mfa#1"
+            ],
+            "expected": [
+              "it_manual.md#seguridad-de-datos-y-backups#0"
+            ],
+            "precision": 0.0,
+            "recall": 0.0,
+            "evidence_recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0.0
+          },
+          {
+            "id": "X5",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "expected": [
+              "hr_policies.md#feriados-y-dias-no-laborables#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X6",
+            "type": "distractor",
+            "retrieved": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "expected": [
+              "hr_policies.md#cumpleanos-y-reconocimientos#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "X7",
+            "type": "distractor",
+            "retrieved": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "expected": [
+              "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P1",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#1"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          },
+          {
+            "id": "P2",
+            "type": "parcial",
+            "retrieved": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "expected": [
+              "hr_policies.md#licencias-y-vacaciones#0"
+            ],
+            "precision": 1.0,
+            "recall": 1.0,
+            "evidence_recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

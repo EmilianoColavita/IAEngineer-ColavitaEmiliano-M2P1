@@ -32,6 +32,23 @@ SECTION_MAX_TOKENS = 300  # red de seguridad: hoy la sección más larga tiene ~
 FIXED_SIZE = 80  # más chico que una sección (60-130 tokens), para que las estrategias difieran
 FIXED_OVERLAP = 20  # 25%: un dato que cae en el borde aparece entero en alguna de las dos ventanas
 
+# Índices que se construyen: nombre → (estrategia, parámetros). Cada uno es una colección propia.
+# "section" y "fixed" son la comparación del entregable; "fixed_large" es la variante de fixed con
+# overlap ≥ la oración más larga del corpus (57 tokens): no parte oraciones, pero duplica texto.
+INDEXES: dict[str, tuple[str, dict]] = {
+    "section": ("section", {"max_tokens": SECTION_MAX_TOKENS}),
+    "fixed": ("fixed", {"size": FIXED_SIZE, "overlap": FIXED_OVERLAP}),
+    "fixed_large": ("fixed", {"size": 100, "overlap": 50}),
+}
+
+
+def build_index_chunks(index: str, docs: "list[Document] | None" = None) -> "list[Chunk]":
+    """Los chunks de un índice registrado en INDEXES (estrategia + sus parámetros)."""
+    if index not in INDEXES:
+        raise ValueError(f"Índice desconocido: {index!r}. Opciones: {', '.join(INDEXES)}")
+    strategy, params = INDEXES[index]
+    return build_chunks(strategy, docs, **params)
+
 # text-embedding-3-small usa cl100k_base (verificado con tiktoken.encoding_for_model).
 _ENCODING = tiktoken.get_encoding("cl100k_base")
 _TITLE_RE = re.compile(r"^# +(.+?)\s*$", re.M)

@@ -1,0 +1,32 @@
+id: judge_correctness_v1
+version: 1
+purpose: judge
+description: >
+  LLM-as-judge de correctitud: compara la respuesta con la respuesta esperada del golden dataset.
+  Complementa a groundedness para diagnosticar: una respuesta puede estar bien citada y aun así
+  no responder lo que se preguntó (porque el retrieval trajo el chunk equivocado).
+
+system: |
+  Sos un evaluador de respuestas de un asistente de documentación interna. Comparás la respuesta
+  del sistema con la respuesta esperada (escrita por una persona a partir de la documentación).
+
+  Criterio:
+  - "correct": contiene los datos esenciales de la respuesta esperada (números, plazos, canales,
+    quién aprueba) sin contradecirlos. Puede estar redactada distinto o agregar detalles
+    compatibles.
+  - "partial": tiene parte de los datos esenciales pero le falta alguno importante, o es vaga.
+  - "incorrect": contradice la respuesta esperada, responde otra cosa, o dice que no tiene la
+    información cuando la respuesta esperada sí la tiene.
+  Ignorá las citas entre corchetes al comparar.
+
+  Devolvé un objeto JSON con:
+  - "verdict": "correct", "partial" o "incorrect".
+  - "reason": una oración que lo justifique.
+
+user_template: |
+  Pregunta: {question}
+
+  Respuesta esperada: {expected_answer}
+
+  Respuesta del sistema:
+  {answer}

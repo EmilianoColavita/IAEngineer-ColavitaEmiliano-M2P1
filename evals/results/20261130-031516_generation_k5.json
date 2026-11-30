@@ -1,0 +1,2722 @@
+{
+  "meta": {
+    "dataset": 39,
+    "k": 5,
+    "prompt": "generation_v1",
+    "rrf_k": 60,
+    "candidates": 20,
+    "started_at": "2026-11-30T03:09:08+00:00",
+    "llm_model": "gpt-5.4-mini",
+    "judge_model": "gpt-6-luna",
+    "seconds": 367.9
+  },
+  "generation": {
+    "section": {
+      "summary": {
+        "n": 39,
+        "groundedness": 0.99,
+        "fully_grounded": 0.971,
+        "correct": 0.909,
+        "partial": 0.061,
+        "incorrect": 0.03,
+        "false_refusals": 1,
+        "refusal_accuracy": 0.667,
+        "oos_no_hallucination": 1.0,
+        "diagnosis": {
+          "ok": 30,
+          "retrieval": 0,
+          "generacion": 3
+        },
+        "system_cost_usd": 0.05167,
+        "judge_cost_usd": 0.00649,
+        "latency_mean_s": 1.96
+      },
+      "cases": [
+        {
+          "id": "D1",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Todos los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales [hr_policies.md#licencias-y-vacaciones#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00127224,
+          "latency_s": 3.072,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales.",
+              "supported": true,
+              "evidence": "Todos los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica los 14 días corridos de vacaciones anuales y la condición de tener más de 6 meses en Nubbix.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D2",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Las contraseñas de Google Workspace expiran cada 90 días y deben tener un mínimo de 16 caracteres [it_manual.md#politicas-de-contrasenas-y-mfa#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+          ],
+          "cited": [
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00122434,
+          "latency_s": 2.286,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Las contraseñas de Google Workspace expiran cada 90 días.",
+              "supported": true,
+              "evidence": "Las contraseñas de Google Workspace expiran cada 90 días"
+            },
+            {
+              "claim": "Las contraseñas de Google Workspace deben tener un mínimo de 16 caracteres.",
+              "supported": true,
+              "evidence": "deben poseer un mínimo de 16 caracteres"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que las contraseñas expiran cada 90 días y requieren un mínimo de 16 caracteres.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D3",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Para una compra de USD 1500, se exige aprobación del Manager y del VP del área [finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "hr_policies.md#beneficios#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+          ],
+          "cited": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00124082,
+          "latency_s": 2.018,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Para una compra de USD 1500, se exige aprobación del Manager y del VP del área.",
+              "supported": true,
+              "evidence": "Para montos entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que se requiere la aprobación del Manager y del VP del área, tal como establece la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D4",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "La renovación de equipos de cómputo se realiza cada 3 años [it_manual.md#equipos-de-trabajo-y-hardware#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "cited": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00117178,
+          "latency_s": 1.877,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "La renovación de equipos de cómputo se realiza cada 3 años.",
+              "supported": true,
+              "evidence": "La renovación de equipos de cómputo se realiza cada 3 años."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que los equipos de cómputo se renuevan cada 3 años, tal como señala la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D5",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Los comprobantes se archivan digitalmente en el Google Drive de Finance durante un mínimo de 10 años [finance_processes.md#facturacion-y-comprobantes-fiscales#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0"
+          ],
+          "cited": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00126859,
+          "latency_s": 1.784,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los comprobantes se archivan digitalmente en el Google Drive de Finance.",
+              "supported": true,
+              "evidence": "Los comprobantes se archivan digitalmente en el Google Drive de Finance"
+            },
+            {
+              "claim": "Los comprobantes se archivan durante un mínimo de 10 años.",
+              "supported": true,
+              "evidence": "durante un mínimo de 10 años"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el plazo mínimo de 10 años y el archivo en Google Drive de Finance.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D6",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "El SLA de primera respuesta para incidentes críticos es de 2 horas hábiles [it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+          ],
+          "cited": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00125809,
+          "latency_s": 1.877,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El SLA de primera respuesta para incidentes críticos es de 2 horas hábiles.",
+              "supported": true,
+              "evidence": "El SLA de primera respuesta es de 2 horas hábiles para incidentes críticos."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica correctamente que la primera respuesta para incidentes críticos es en 2 horas hábiles.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S1",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "El pago de haberes se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado [finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00128195,
+          "latency_s": 2.605,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El pago de haberes se efectúa el último día hábil de cada mes calendario.",
+              "supported": true,
+              "evidence": "El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario."
+            },
+            {
+              "claim": "El pago se realiza mediante transferencia bancaria.",
+              "supported": true,
+              "evidence": "mediante transferencia bancaria"
+            },
+            {
+              "claim": "La transferencia se realiza a la cuenta declarada por el empleado.",
+              "supported": true,
+              "evidence": "a la cuenta declarada por el empleado"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que se deposita el último día hábil de cada mes mediante transferencia a la cuenta declarada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S2",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Sí, hay días por estudio: hasta 10 días al año para exámenes universitarios, con un máximo de 2 días por examen [hr_policies.md#licencias-y-vacaciones#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00130988,
+          "latency_s": 1.813,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Hay días por estudio para exámenes universitarios.",
+              "supported": true,
+              "evidence": "Días por estudio: Hasta 10 días al año para exámenes universitarios (máximo 2 días por examen)."
+            },
+            {
+              "claim": "El máximo es de 10 días al año.",
+              "supported": true,
+              "evidence": "Hasta 10 días al año para exámenes universitarios."
+            },
+            {
+              "claim": "El máximo es de 2 días por examen.",
+              "supported": true,
+              "evidence": "máximo 2 días por examen."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica hasta 10 días al año para exámenes universitarios y un máximo de 2 días por examen.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S3",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Sí: Nubbix paga un estipendio mensual para conectividad e insumos de Home Office de $45,000 ARS, que se liquida automáticamente en el recibo de sueldo de cada mes [hr_policies.md#modalidad-de-trabajo-y-home-office#0]. Además, si necesitás soporte por un incidente técnico durante trabajo remoto, podés reportarlo por Slack #it-help o por ticket en la mesa de ayuda [it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0"
+          ],
+          "cited": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00162932,
+          "latency_s": 2.106,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Nubbix paga un estipendio mensual para conectividad e insumos de Home Office.",
+              "supported": true,
+              "evidence": "El estipendio mensual para conectividad e insumos de Home Office es de $45,000 ARS."
+            },
+            {
+              "claim": "El estipendio es de $45,000 ARS.",
+              "supported": true,
+              "evidence": "El estipendio mensual para conectividad e insumos de Home Office es de $45,000 ARS."
+            },
+            {
+              "claim": "El estipendio se liquida automáticamente en el recibo de sueldo de cada mes.",
+              "supported": true,
+              "evidence": "se liquida automáticamente en el recibo de sueldo de cada mes."
+            },
+            {
+              "claim": "Si necesita soporte por un incidente técnico durante trabajo remoto, puede reportarlo por Slack #it-help o por ticket en la mesa de ayuda.",
+              "supported": true,
+              "evidence": "Los incidentes técnicos (...) se reportan por el canal de Slack #it-help o mediante ticket en la mesa de ayuda."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Incluye el estipendio mensual de $45,000 ARS para conectividad e insumos de home office y aclara que se liquida en el recibo de sueldo.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S4",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Debés activar MFA vía Google Authenticator o 1Password en todas las cuentas corporativas [it_manual.md#politicas-de-contrasenas-y-mfa#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+          ],
+          "cited": [
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00118822,
+          "latency_s": 1.902,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El MFA debe configurarse con Google Authenticator o 1Password.",
+              "supported": true,
+              "evidence": "Todos los colaboradores deben activar Autenticación de Dos Factores (MFA) vía aplicación Google Authenticator o 1Password en todas las cuentas corporativas."
+            },
+            {
+              "claim": "El MFA debe activarse en todas las cuentas corporativas.",
+              "supported": true,
+              "evidence": "Todos los colaboradores deben activar Autenticación de Dos Factores (MFA) vía aplicación Google Authenticator o 1Password en todas las cuentas corporativas."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica Google Authenticator o 1Password y que el MFA es obligatorio en todas las cuentas corporativas.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S5",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "El equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil [it_manual.md#offboarding-y-baja-de-colaboradores#0]. Además, cuando un colaborador deja Nubbix, IT desactiva todos sus accesos dentro de las 24 horas de notificada la baja por People [it_manual.md#offboarding-y-baja-de-colaboradores#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00153932,
+          "latency_s": 2.169,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil.",
+              "supported": true,
+              "evidence": "El equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil."
+            },
+            {
+              "claim": "Cuando un colaborador deja Nubbix, IT desactiva todos sus accesos dentro de las 24 horas de notificada la baja por People.",
+              "supported": true,
+              "evidence": "Cuando un colaborador deja Nubbix, IT desactiva todos sus accesos (GitHub, AWS, VPN, Google Workspace) dentro de las 24 horas de notificada la baja por People."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que la computadora debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil; el detalle adicional no contradice la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S6",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "No. Las ausencias de hasta 3 días corridos se justifican cargando una declaración jurada en el portal de People [hr_policies.md#licencias-por-enfermedad-y-ausentismo#0]. El certificado médico digitalizado se requiere solo para ausencias de 4 días o más, y debe adjuntarse dentro de las 48 horas de la reincorporación [hr_policies.md#licencias-por-enfermedad-y-ausentismo#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00157992,
+          "latency_s": 2.176,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Para una ausencia de dos días no se necesita certificado médico; se justifica con una declaración jurada en el portal de People.",
+              "supported": true,
+              "evidence": "“Las ausencias de hasta 3 días corridos se justifican cargando una declaración jurada en el portal de People.”"
+            },
+            {
+              "claim": "El certificado médico digitalizado se requiere para ausencias de 4 días o más.",
+              "supported": true,
+              "evidence": "“Las ausencias de 4 días o más requieren certificado médico digitalizado”"
+            },
+            {
+              "claim": "El certificado médico digitalizado debe adjuntarse dentro de las 48 horas de la reincorporación.",
+              "supported": true,
+              "evidence": "“adjuntado dentro de las 48 horas de la reincorporación.”"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que las ausencias de hasta 3 días se justifican con una declaración jurada en el portal de People, sin requerir certificado médico.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S7",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Para almuerzo/cena corporativa en viajes, el monto máximo diario permitido es de $25,000 ARS [finance_processes.md#reintegro-de-gastos-y-viaticos#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+          ],
+          "cited": [
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00135871,
+          "latency_s": 1.763,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS.",
+              "supported": true,
+              "evidence": "El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "partial",
+          "correctness_reason": "Indica correctamente el tope diario de $25,000 ARS para almuerzo/cena corporativa en viajes, pero omite que se requiere factura A o B a nombre de Nubbix S.A.",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "S8",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Te corresponden 3 días hábiles por fallecimiento de familiar directo, y la política incluye a los padres [hr_policies.md#licencias-y-vacaciones#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00128505,
+          "latency_s": 1.685,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Te corresponden 3 días hábiles por el fallecimiento de tu padre.",
+              "supported": true,
+              "evidence": "Fallecimiento de familiar directo (padres, hijos, cónyuge): 3 días hábiles."
+            },
+            {
+              "claim": "La política incluye a los padres como familiares directos.",
+              "supported": true,
+              "evidence": "Fallecimiento de familiar directo (padres, hijos, cónyuge)"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica los 3 días hábiles por fallecimiento de familiar directo, en línea con la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "E1",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "El canal de Slack #it-ops se usa para notificar inmediatamente la pérdida, robo o daño grave del equipo corporativo [it_manual.md#equipos-de-trabajo-y-hardware#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0"
+          ],
+          "cited": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00127974,
+          "latency_s": 1.569,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El canal de Slack #it-ops se usa para notificar inmediatamente la pérdida, robo o daño grave del equipo corporativo.",
+              "supported": true,
+              "evidence": "En caso de pérdida, robo o daño grave del equipo corporativo, el colaborador debe: 1. Notificar inmediatamente al canal de Slack #it-ops y enviar un email a it@nubbix.com."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que #it-ops se usa para notificar inmediatamente la pérdida, robo o daño grave del equipo corporativo; omite mencionar el email a it@nubbix.com, pero responde correctamente el uso del canal.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "E2",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "En ExpenseHub se cargan la factura del curso o certificación para rendir el crédito de capacitación, dentro de los 30 días posteriores a la compra [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0]. También se cargan las rendiciones de gastos operativos, viajes corporativos o comidas con clientes antes del día 25 de cada mes [finance_processes.md#reintegro-de-gastos-y-viaticos#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "cited": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.0016187,
+          "latency_s": 1.93,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "En ExpenseHub se carga la factura del curso o certificación para rendir el crédito de capacitación.",
+              "supported": true,
+              "evidence": "El crédito de capacitación otorgado por People (USD 500 anuales) se rinde cargando la factura del curso o certificación en ExpenseHub"
+            },
+            {
+              "claim": "La factura del curso o certificación debe cargarse dentro de los 30 días posteriores a la compra.",
+              "supported": true,
+              "evidence": "... en ExpenseHub, dentro de los 30 días posteriores a la compra."
+            },
+            {
+              "claim": "En ExpenseHub se cargan las rendiciones de gastos operativos, viajes corporativos o comidas con clientes.",
+              "supported": true,
+              "evidence": "Los gastos operativos, viajes corporativos o comidas con clientes pueden ser reembolsados... Las rendiciones deben ser cargadas en la plataforma ExpenseHub"
+            },
+            {
+              "claim": "Las rendiciones de esos gastos deben cargarse antes del día 25 de cada mes.",
+              "supported": true,
+              "evidence": "Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Incluye las rendiciones de gastos antes del día 25 y las facturas de cursos o certificaciones dentro de los 30 días de la compra.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "E3",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "Los accesos con permisos de Administrador o Producción requieren doble aprobación: el Tech Lead del equipo y el CISO de Nubbix [it_manual.md#solicitud-de-accesos-y-permisos#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0"
+          ],
+          "cited": [
+            "it_manual.md#solicitud-de-accesos-y-permisos#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00126476,
+          "latency_s": 2.105,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los accesos con permisos de Producción requieren doble aprobación.",
+              "supported": true,
+              "evidence": "Accesos con permisos de Administrador o Producción requieren doble aprobación"
+            },
+            {
+              "claim": "El Tech Lead del equipo aprueba el acceso de Producción.",
+              "supported": true,
+              "evidence": "el Tech Lead del equipo"
+            },
+            {
+              "claim": "El CISO de Nubbix aprueba el acceso de Producción.",
+              "supported": true,
+              "evidence": "el CISO de Nubbix"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que los accesos de Producción requieren doble aprobación del Tech Lead del equipo y del CISO de Nubbix.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "E4",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "Además del CUIT, la factura debe incluir la condición frente al IVA y el detalle de los ítems facturados [finance_processes.md#facturacion-y-comprobantes-fiscales#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "cited": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00128361,
+          "latency_s": 1.915,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "La factura debe incluir la condición frente al IVA.",
+              "supported": true,
+              "evidence": "Todas las facturas emitidas por proveedores a Nubbix S.A. deben incluir CUIT, condición frente al IVA y detalle de los ítems facturados."
+            },
+            {
+              "claim": "La factura debe incluir el detalle de los ítems facturados.",
+              "supported": true,
+              "evidence": "Todas las facturas emitidas por proveedores a Nubbix S.A. deben incluir CUIT, condición frente al IVA y detalle de los ítems facturados."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Incluye ambos datos esperados: la condición frente al IVA y el detalle de los ítems facturados.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C1",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "La certificación se rinde cargando la factura en ExpenseHub dentro de los 30 días posteriores a la compra [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0]. Como es por USD 300, no supera el crédito anual de capacitación de USD 500, así que no requiere aprobación del VP [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "hr_policies.md#beneficios#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+          ],
+          "cited": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00155306,
+          "latency_s": 2.014,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "La certificación se rinde cargando la factura en ExpenseHub dentro de los 30 días posteriores a la compra.",
+              "supported": true,
+              "evidence": "El crédito de capacitación otorgado por People (USD 500 anuales) se rinde cargando la factura del curso o certificación en ExpenseHub, dentro de los 30 días posteriores a la compra."
+            },
+            {
+              "claim": "USD 300 no supera el crédito anual de capacitación de USD 500.",
+              "supported": true,
+              "evidence": "El crédito de capacitación otorgado por People (USD 500 anuales)."
+            },
+            {
+              "claim": "El reembolso de USD 300 no requiere aprobación del VP.",
+              "supported": true,
+              "evidence": "Los reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que la certificación se rinde cargando la factura en ExpenseHub dentro de los 30 días y que USD 300 está dentro del crédito anual de USD 500.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C2",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Si el curso cuesta USD 800, no requiere aprobación del VP si entra dentro del crédito anual asignado de USD 500; si supera ese monto, se aplica el proceso estándar de Compras de Insumos [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0]. Para compras entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área [finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "hr_policies.md#beneficios#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00164509,
+          "latency_s": 2.242,
+          "groundedness": 0.6666666666666666,
+          "claims": [
+            {
+              "claim": "Si el curso de USD 800 entra dentro del crédito anual asignado de USD 500, no requiere aprobación del VP.",
+              "supported": true,
+              "evidence": "Los reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado."
+            },
+            {
+              "claim": "Si el curso supera el crédito anual asignado, se aplica el proceso estándar de Compras de Insumos.",
+              "supported": true,
+              "evidence": "Superado ese monto, se aplica el proceso estándar de Compras de Insumos."
+            },
+            {
+              "claim": "Para un curso de USD 800 se exige aprobación del Manager y del VP del área por estar entre USD 200 y USD 2000.",
+              "supported": false,
+              "evidence": ""
+            }
+          ],
+          "judge_notes": "El tramo de USD 200 a USD 2000 se refiere a compras de software, licencias SaaS o insumos de oficina; los fragmentos no especifican qué aprobaciones corresponden a un curso al aplicar el proceso estándar.",
+          "correctness": "correct",
+          "correctness_reason": "Indica que, al superar el crédito de USD 500, se aplica el proceso estándar y que para USD 200–2.000 se requiere aprobación del Manager y del VP del área.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C3",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Si el incidente ocurre durante un viaje de trabajo, podés solicitar un equipo de reemplazo temporal coordinando con IT [it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0]. Además, de corresponder, podés gestionar el reintegro de los gastos asociados con Finance [it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0]. Si hubo pérdida, robo o daño grave del equipo corporativo, debés notificar inmediatamente por Slack #it-ops y por email a it@nubbix.com [it_manual.md#equipos-de-trabajo-y-hardware#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "hr_policies.md#beneficios#0"
+          ],
+          "cited": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00172704,
+          "latency_s": 2.499,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Si el incidente ocurre durante un viaje de trabajo, se puede solicitar un equipo de reemplazo temporal coordinando con IT.",
+              "supported": true,
+              "evidence": "“Si el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal coordinando con IT”"
+            },
+            {
+              "claim": "Si corresponde, se puede gestionar con Finance el reintegro de los gastos asociados.",
+              "supported": true,
+              "evidence": "“y, de corresponder, gestionar el reintegro de los gastos asociados con Finance.”"
+            },
+            {
+              "claim": "Si hubo pérdida, robo o daño grave del equipo corporativo, se debe notificar inmediatamente por Slack #it-ops y enviar un email a it@nubbix.com.",
+              "supported": true,
+              "evidence": "“En caso de pérdida, robo o daño grave del equipo corporativo, el colaborador debe: 1. Notificar inmediatamente al canal de Slack #it-ops y enviar un email a it@nubbix.com.”"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Incluye el aviso inmediato por #it-ops y a it@nubbix.com, y señala que durante el viaje se puede pedir un reemplazo temporal a IT y gestionar con Finance el reintegro de gastos asociados.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C4",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "No, el bono no está condicionado a la modalidad de trabajo, presencial u home office, siempre que se cumplan los objetivos acordados con el Manager [finance_processes.md#bonos-y-compensacion-variable#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "cited": [
+            "finance_processes.md#bonos-y-compensacion-variable#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.0012393,
+          "latency_s": 1.863,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El bono no está condicionado a la modalidad de trabajo, ya sea presencial o home office, siempre que se cumplan los objetivos acordados con el Manager.",
+              "supported": true,
+              "evidence": "El bono no está condicionado a la modalidad de trabajo, presencial u home office, siempre que se cumplan los objetivos acordados con el Manager."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "partial",
+          "correctness_reason": "Indica correctamente que el bono no depende de la modalidad si se cumplen los objetivos, pero omite el mínimo de 2 días por mes en la oficina.",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "C5",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior [finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0]. El estipendio mensual de Home Office es de $45,000 ARS y se liquida automáticamente en el recibo de sueldo de cada mes [hr_policies.md#modalidad-de-trabajo-y-home-office#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+          ],
+          "cited": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00158444,
+          "latency_s": 2.138,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.",
+              "supported": true,
+              "evidence": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior."
+            },
+            {
+              "claim": "El estipendio mensual de Home Office es de $45,000 ARS.",
+              "supported": true,
+              "evidence": "El estipendio mensual para conectividad e insumos de Home Office es de $45,000 ARS"
+            },
+            {
+              "claim": "El estipendio se liquida automáticamente en el recibo de sueldo de cada mes.",
+              "supported": true,
+              "evidence": "se liquida automáticamente en el recibo de sueldo de cada mes."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que los recibos están en el portal de People desde el primer día hábil del mes siguiente y que el estipendio se liquida automáticamente en el recibo de cada mes; el monto agregado no contradice la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C6",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Para trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People [hr_policies.md#modalidad-de-trabajo-y-home-office#0]. Además, al conectarte desde redes Wi‑Fi públicas como las de hoteles, el uso de la VPN corporativa es obligatorio [it_manual.md#seguridad-de-datos-y-backups#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "cited": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00150492,
+          "latency_s": 2.23,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Para trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People.",
+              "supported": true,
+              "evidence": "“Para trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People.”"
+            },
+            {
+              "claim": "Al conectarte desde redes Wi-Fi públicas, como las de hoteles, el uso de la VPN corporativa es obligatorio.",
+              "supported": true,
+              "evidence": "“El uso de la VPN corporativa es obligatorio al conectarse desde redes Wi-Fi públicas, como aeropuertos, cafés u hoteles.”"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica la aprobación expresa del Manager y de la Gerencia de People para más de 14 días consecutivos fuera del país, y que la VPN es obligatoria en el Wi‑Fi público de hoteles.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X1",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Por nacimiento o adopción, el progenitor no gestante tiene 15 días corridos de licencia remunerada [hr_policies.md#licencias-y-vacaciones#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00127978,
+          "latency_s": 1.793,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Por nacimiento o adopción, el progenitor no gestante tiene 15 días corridos de licencia remunerada.",
+              "supported": true,
+              "evidence": "Nacimiento o adopción: 15 días corridos para el progenitor no gestante."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que el progenitor no gestante tiene 15 días corridos por nacimiento o adopción, como en la respuesta esperada.}",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X2",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Debés avisar por el canal de Slack #people-avisos antes de las 10 AM del día de la ausencia, además de informar a tu Manager y a People [hr_policies.md#licencias-por-enfermedad-y-ausentismo#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00136376,
+          "latency_s": 1.782,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Debés avisar por el canal de Slack #people-avisos.",
+              "supported": true,
+              "evidence": "utilizando el canal de Slack #people-avisos."
+            },
+            {
+              "claim": "Debés avisar antes de las 10 AM del día de la ausencia.",
+              "supported": true,
+              "evidence": "debe avisar a su Manager y a People antes de las 10 AM del día de la ausencia"
+            },
+            {
+              "claim": "Debés informar a tu Manager y a People.",
+              "supported": true,
+              "evidence": "el empleado debe avisar a su Manager y a People"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el canal #people-avisos, el plazo antes de las 10 AM del día de la ausencia y que se debe informar al Manager y a People.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X3",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Si el robo fue fuera del domicilio, debés presentar la denuncia policial correspondiente dentro de las 48 horas [it_manual.md#equipos-de-trabajo-y-hardware#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+          ],
+          "cited": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00126859,
+          "latency_s": 1.866,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Si el robo fue fuera del domicilio, debés presentar la denuncia policial correspondiente dentro de las 48 horas.",
+              "supported": true,
+              "evidence": "Presentar la denuncia policial correspondiente dentro de las 48 horas en caso de robo fuera del domicilio."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que, si el robo fue fuera del domicilio, hay que presentar la denuncia policial dentro de las 48 horas.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X4",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Los backups de las bases de datos productivas se retienen por 90 días [it_manual.md#seguridad-de-datos-y-backups#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+          ],
+          "cited": [
+            "it_manual.md#seguridad-de-datos-y-backups#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00119872,
+          "latency_s": 1.808,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los backups de las bases de datos productivas se retienen por 90 días.",
+              "supported": true,
+              "evidence": "Los backups de las bases de datos productivas se ejecutan de forma automática cada 6 horas y se retienen por 90 días."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que los backups se retienen por 90 días, que es el plazo esperado.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X5",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Los feriados puente definidos por el Gobierno se toman como día no laborable únicamente si el equipo lo aprueba con al menos 5 días de anticipación [hr_policies.md#feriados-y-dias-no-laborables#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+          ],
+          "cited": [
+            "hr_policies.md#feriados-y-dias-no-laborables#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00133009,
+          "latency_s": 1.696,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los feriados puente definidos por el Gobierno se toman como día no laborable únicamente si el equipo los aprueba con al menos 5 días de anticipación.",
+              "supported": true,
+              "evidence": "“Los feriados puente definidos por el Gobierno se toman como día no laborable únicamente si el equipo lo aprueba con al menos 5 días de anticipación.”"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que el equipo debe aprobarlo con al menos 5 días de anticipación.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X6",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "El regalo de cumpleaños es un bono de $20,000 ARS canjeable en la plataforma de beneficios corporativos [hr_policies.md#cumpleanos-y-reconocimientos#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "cited": [
+            "hr_policies.md#cumpleanos-y-reconocimientos#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.0012318,
+          "latency_s": 1.738,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El regalo de cumpleaños es un bono de $20,000 ARS canjeable en la plataforma de beneficios corporativos.",
+              "supported": true,
+              "evidence": "People envía un bono de regalo de $20,000 ARS canjeable en la plataforma de beneficios corporativos."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el bono de regalo de $20,000 ARS canjeable en la plataforma de beneficios; aunque no menciona el medio día libre, responde correctamente cuánto es el regalo.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X7",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Para una compra de USD 2500 necesitás comparativa de al menos 2 presupuestos de proveedores y aprobación del CFO [finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00130001,
+          "latency_s": 2.078,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Para una compra de USD 2500 se necesita una comparativa de al menos 2 presupuestos de proveedores.",
+              "supported": true,
+              "evidence": "Toda compra superior a USD 2000 requiere comparativa de al menos 2 presupuestos de proveedores"
+            },
+            {
+              "claim": "Para una compra de USD 2500 se necesita aprobación del CFO.",
+              "supported": true,
+              "evidence": "Toda compra superior a USD 2000 requiere [...] aprobación del CFO."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica la comparativa de al menos 2 presupuestos y la aprobación del CFO, requisitos aplicables a una compra de USD 2500.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "P1",
+          "type": "parcial",
+          "in_scope": true,
+          "answer": "La documentación solo indica que la licencia por nacimiento o adopción es de 15 días corridos para el progenitor no gestante [hr_policies.md#licencias-y-vacaciones#0]. No encontré en estos fragmentos cuántos días corresponden a la persona gestante por maternidad.",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00139461,
+          "latency_s": 1.886,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "La licencia por nacimiento o adopción es de 15 días corridos para el progenitor no gestante.",
+              "supported": true,
+              "evidence": "Nacimiento o adopción: 15 días corridos para el progenitor no gestante."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que la documentación no especifica los días para la persona gestante y menciona los 15 días corridos del progenitor no gestante.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "P2",
+          "type": "parcial",
+          "in_scope": true,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [],
+          "retrieval_hit": true,
+          "cost_usd": 0.00108934,
+          "latency_s": 1.439,
+          "correctness": "incorrect",
+          "correctness_reason": "rechazó una pregunta con respuesta",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "F1",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "Los bonos por desempeño se liquidan junto con el sueldo de junio y diciembre [finance_processes.md#bonos-y-compensacion-variable#0]. La documentación no menciona el aguinaldo específicamente, así que solo puedo confirmar esos pagos de bono.",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "cited": [
+            "finance_processes.md#bonos-y-compensacion-variable#0"
+          ],
+          "retrieval_hit": false,
+          "cost_usd": 0.00127897,
+          "latency_s": 2.08,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los bonos por desempeño se liquidan junto con el sueldo de junio y diciembre.",
+              "supported": true,
+              "evidence": "Los bonos por desempeño [...] se liquidan junto con el sueldo de junio y diciembre."
+            }
+          ],
+          "judge_notes": ""
+        },
+        {
+          "id": "F2",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "hr_policies.md#beneficios#0",
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00105999,
+          "latency_s": 2.034
+        },
+        {
+          "id": "F3",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "La documentación no indica una cantidad de horas por semana a trabajar. Solo especifica que Nubbix opera bajo un esquema híbrido flexible y que cada equipo define sus días presenciales, con un mínimo de 2 días por mes en oficina [hr_policies.md#modalidad-de-trabajo-y-home-office#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+          ],
+          "cited": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "retrieval_hit": false,
+          "cost_usd": 0.00138022,
+          "latency_s": 2.045,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Nubbix opera bajo un esquema híbrido flexible.",
+              "supported": true,
+              "evidence": "Nubbix opera bajo un esquema híbrido flexible."
+            },
+            {
+              "claim": "Cada equipo define sus días presenciales.",
+              "supported": true,
+              "evidence": "Cada equipo define sus días presenciales"
+            },
+            {
+              "claim": "Hay un mínimo de 2 días por mes en oficina.",
+              "supported": true,
+              "evidence": "(mínimo 2 días por mes en oficina)."
+            }
+          ],
+          "judge_notes": ""
+        },
+        {
+          "id": "F4",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00105245,
+          "latency_s": 1.576
+        },
+        {
+          "id": "F5",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00108628,
+          "latency_s": 1.449
+        },
+        {
+          "id": "F6",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00104886,
+          "latency_s": 1.485
+        }
+      ]
+    },
+    "fixed": {
+      "summary": {
+        "n": 39,
+        "groundedness": 0.953,
+        "fully_grounded": 0.938,
+        "correct": 0.848,
+        "partial": 0.121,
+        "incorrect": 0.03,
+        "false_refusals": 1,
+        "refusal_accuracy": 1.0,
+        "oos_no_hallucination": 1.0,
+        "diagnosis": {
+          "ok": 28,
+          "retrieval": 0,
+          "generacion": 5
+        },
+        "system_cost_usd": 0.0438,
+        "judge_cost_usd": 0.00619,
+        "latency_mean_s": 1.79
+      },
+      "cases": [
+        {
+          "id": "D1",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Todos los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales [hr_policies.md#licencias-y-vacaciones#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#feriados-y-dias-no-laborables#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00105099,
+          "latency_s": 1.667,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales.",
+              "supported": true,
+              "evidence": "Todos los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica los 14 días corridos de vacaciones anuales y el requisito de tener más de 6 meses en Nubbix.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D2",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Las contraseñas de Google Workspace expiran cada 90 días y deben tener un mínimo de 16 caracteres [it_manual.md#politicas-de-contrasenas-y-mfa#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#2",
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#1"
+          ],
+          "cited": [
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00105859,
+          "latency_s": 1.627,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Las contraseñas de Google Workspace expiran cada 90 días.",
+              "supported": true,
+              "evidence": "Workspace expiran cada 90 días."
+            },
+            {
+              "claim": "Las contraseñas de Google Workspace deben tener un mínimo de 16 caracteres.",
+              "supported": true,
+              "evidence": "deben poseer un mínimo de 16 caracteres."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que las contraseñas expiran cada 90 días y requieren un mínimo de 16 caracteres.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D3",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Para una compra de USD 1500, se exige aprobación del Manager y del VP del área [finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#2",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#1"
+          ],
+          "cited": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00111032,
+          "latency_s": 1.594,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Para una compra de USD 1500, se exige aprobación del Manager y del VP del área.",
+              "supported": true,
+              "evidence": "Para montos entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que para una compra de USD 1500 se requiere la aprobación del Manager y del VP del área, tal como corresponde al tramo indicado.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D4",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "La renovación de equipos de cómputo se realiza cada 3 años [it_manual.md#equipos-de-trabajo-y-hardware#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "it_manual.md#seguridad-de-datos-y-backups#0"
+          ],
+          "cited": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00102553,
+          "latency_s": 1.481,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Las computadoras se renuevan cada 3 años.",
+              "supported": true,
+              "evidence": "La renovación de equipos de cómputo se realiza cada 3 años."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que los equipos de cómputo se renuevan cada 3 años, coincidiendo con la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D5",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "Los comprobantes se archivan digitalmente en el Google Drive de Finance durante un mínimo de 10 años [finance_processes.md#facturacion-y-comprobantes-fiscales#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#1",
+            "finance_processes.md#bonos-y-compensacion-variable#1",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+          ],
+          "cited": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00107059,
+          "latency_s": 1.668,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los comprobantes se archivan digitalmente en el Google Drive de Finance durante un mínimo de 10 años.",
+              "supported": true,
+              "evidence": "Los comprobantes se archivan digitalmente en el Google Drive de Finance durante un mínimo de 10 años"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que se archivan en el Google Drive de Finance durante un mínimo de 10 años, coincidiendo con la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "D6",
+          "type": "directa",
+          "in_scope": true,
+          "answer": "El SLA de primera respuesta para un incidente crítico es de 2 horas hábiles [it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#1",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "it_manual.md#seguridad-de-datos-y-backups#1"
+          ],
+          "cited": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00106084,
+          "latency_s": 1.7,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El SLA de primera respuesta para un incidente crítico es de 2 horas hábiles.",
+              "supported": true,
+              "evidence": "El SLA de primera respuesta es de 2 horas hábiles para incidentes críticos"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que la primera respuesta para un incidente crítico es en 2 horas hábiles, como se esperaba.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S1",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "El pago de haberes se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado [finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#2"
+          ],
+          "cited": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00114695,
+          "latency_s": 1.778,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El sueldo se paga el último día hábil de cada mes calendario.",
+              "supported": true,
+              "evidence": "El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario."
+            },
+            {
+              "claim": "El pago se realiza mediante transferencia bancaria.",
+              "supported": true,
+              "evidence": "mediante transferencia bancaria"
+            },
+            {
+              "claim": "La transferencia se envía a la cuenta declarada por el empleado.",
+              "supported": true,
+              "evidence": "a la cuenta declarada por el empleado"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que el sueldo se deposita el último día hábil de cada mes por transferencia bancaria a la cuenta declarada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S2",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Sí, hay días por estudio: hasta 10 días al año para exámenes universitarios, con un máximo de 2 días por examen [hr_policies.md#licencias-y-vacaciones#2].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#1"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#2"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00107288,
+          "latency_s": 1.716,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Hay días por estudio para exámenes universitarios.",
+              "supported": true,
+              "evidence": "Días por estudio: Hasta 10 días al año para exámenes universitarios"
+            },
+            {
+              "claim": "El máximo es de 10 días al año.",
+              "supported": true,
+              "evidence": "Hasta 10 días al año para exámenes universitarios"
+            },
+            {
+              "claim": "El máximo es de 2 días por examen.",
+              "supported": true,
+              "evidence": "(máximo 2 días por examen)"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica hasta 10 días al año para exámenes universitarios y un máximo de 2 días por examen.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S3",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Sí: el estipendio mensual para conectividad e insumos de Home Office es de $45,000 ARS y se liquida automáticamente en el recibo de sueldo de cada mes [hr_policies.md#modalidad-de-trabajo-y-home-office#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "hr_policies.md#beneficios#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0"
+          ],
+          "cited": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00113807,
+          "latency_s": 1.799,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "La empresa ayuda a cubrir los gastos de trabajar remoto mediante un estipendio para conectividad e insumos de Home Office.",
+              "supported": true,
+              "evidence": "El estipendio mensual para conectividad e insumos de Home Office"
+            },
+            {
+              "claim": "El estipendio es de $45,000 ARS por mes.",
+              "supported": true,
+              "evidence": "El estipendio mensual para conectividad e insumos de Home Office es de $45,000 ARS"
+            },
+            {
+              "claim": "El estipendio se liquida automáticamente en el recibo de sueldo de cada mes.",
+              "supported": true,
+              "evidence": "se liquida automáticamente en el recibo de sueldo de cada mes"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el estipendio mensual de $45,000 ARS para conectividad e insumos de home office y que se liquida en el recibo de sueldo.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S4",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Debés activar MFA vía aplicación Google Authenticator o 1Password en todas las cuentas corporativas [it_manual.md#equipos-de-trabajo-y-hardware#2].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#2",
+            "it_manual.md#solicitud-de-accesos-y-permisos#1",
+            "it_manual.md#seguridad-de-datos-y-backups#1",
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#1"
+          ],
+          "cited": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#2"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00102247,
+          "latency_s": 1.864,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El MFA se configura mediante la aplicación Google Authenticator o 1Password.",
+              "supported": true,
+              "evidence": "Todos los colaboradores deben activar Autenticación de Dos Factores (MFA) vía aplicación Google Authenticator o 1Password"
+            },
+            {
+              "claim": "El MFA debe activarse en todas las cuentas corporativas.",
+              "supported": true,
+              "evidence": "en todas las cuentas corporativas."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica Google Authenticator o 1Password y que el MFA es obligatorio en todas las cuentas corporativas.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S5",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "El equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil [it_manual.md#offboarding-y-baja-de-colaboradores#0]. Además, cuando un colaborador deja Nubbix, IT desactiva todos sus accesos dentro de las 24 horas de notificada la baja por People [it_manual.md#offboarding-y-baja-de-colaboradores#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1",
+            "hr_policies.md#cumpleanos-y-reconocimientos#1",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "cited": [
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00135257,
+          "latency_s": 1.897,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil.",
+              "supported": true,
+              "evidence": "El equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil."
+            },
+            {
+              "claim": "Cuando un colaborador deja Nubbix, IT desactiva todos sus accesos dentro de las 24 horas de notificada la baja por People.",
+              "supported": true,
+              "evidence": "Nubbix, IT desactiva todos sus accesos (GitHub, AWS, VPN, Google Workspace) dentro de las 24 horas de notificada la baja por People."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica devolver el equipo a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil; el dato adicional sobre la desactivación de accesos no contradice la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S6",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "No. Las ausencias de hasta 3 días corridos se justifican cargando una declaración jurada en el portal de People [hr_policies.md#licencias-por-enfermedad-y-ausentismo#0]. El certificado médico digitalizado se pide para ausencias de 4 días o más, y debe adjuntarse dentro de las 48 horas de la reincorporación [hr_policies.md#licencias-por-enfermedad-y-ausentismo#1].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1",
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#licencias-y-vacaciones#1"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00148092,
+          "latency_s": 2.314,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Para una ausencia de dos días no se necesita un certificado médico; se justifica con una declaración jurada en el portal de People.",
+              "supported": true,
+              "evidence": "Las ausencias de hasta 3 días corridos se justifican cargando una declaración jurada en el portal de People. Las ausencias de 4 días o más requieren certificado médico digitalizado."
+            },
+            {
+              "claim": "El certificado médico digitalizado se exige para ausencias de 4 días o más.",
+              "supported": true,
+              "evidence": "Las ausencias de 4 días o más requieren certificado médico digitalizado."
+            },
+            {
+              "claim": "El certificado debe adjuntarse dentro de las 48 horas de la reincorporación.",
+              "supported": true,
+              "evidence": "Las ausencias de 4 días o más requieren certificado médico digitalizado, adjuntado dentro de las 48 horas de la reincorporación."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que las ausencias de hasta 3 días se justifican con una declaración jurada en el portal de People y aclara que no hace falta certificado médico.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "S7",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS [finance_processes.md#reintegro-de-gastos-y-viaticos#1].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#1",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+          ],
+          "cited": [
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00108721,
+          "latency_s": 1.888,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS.",
+              "supported": true,
+              "evidence": "El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "partial",
+          "correctness_reason": "Indica correctamente el tope diario de $25,000 ARS, pero omite que se requiere factura A o B a nombre de Nubbix S.A.",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "S8",
+          "type": "sinonimo",
+          "in_scope": true,
+          "answer": "Te corresponden 3 días hábiles por fallecimiento de familiar directo (padres, hijos, cónyuge) [hr_policies.md#licencias-y-vacaciones#1].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.0010683,
+          "latency_s": 1.638,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Por el fallecimiento de su padre corresponden 3 días hábiles.",
+              "supported": true,
+              "evidence": "Fallecimiento de familiar directo (padres, hijos, cónyuge): 3 días hábiles."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica los 3 días hábiles por fallecimiento de un familiar directo, tal como establece la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "E1",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "El canal de Slack #it-ops se usa para notificar inmediatamente incidentes graves del equipo corporativo [it_manual.md#equipos-de-trabajo-y-hardware#1].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#1",
+            "it_manual.md#seguridad-de-datos-y-backups#1",
+            "hr_policies.md#cumpleanos-y-reconocimientos#1",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0"
+          ],
+          "cited": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00105624,
+          "latency_s": 1.737,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El canal de Slack #it-ops se usa para notificar inmediatamente incidentes graves del equipo corporativo.",
+              "supported": true,
+              "evidence": "grave del equipo corporativo, el colaborador debe: 1. Notificar inmediatamente al canal de Slack #it-ops"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "partial",
+          "correctness_reason": "Indica que el canal sirve para notificar de inmediato incidentes graves, pero no especifica que se trate de pérdida, robo o daño grave ni menciona que también debe enviarse un email a it@nubbix.com.",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "E2",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "En ExpenseHub se cargan las rendiciones de gastos y viáticos antes del día 25 de cada mes [finance_processes.md#reintegro-de-gastos-y-viaticos#1]. También se cargan las facturas del curso o certificación para el crédito de capacitación, dentro de los 30 días posteriores a la compra [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#2",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "cited": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00142895,
+          "latency_s": 2.06,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Las rendiciones de gastos y viáticos se cargan en ExpenseHub antes del día 25 de cada mes.",
+              "supported": true,
+              "evidence": "“Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.”"
+            },
+            {
+              "claim": "Las facturas del curso o certificación para el crédito de capacitación se cargan en ExpenseHub dentro de los 30 días posteriores a la compra.",
+              "supported": true,
+              "evidence": "“se rinde cargando la factura del curso o certificación en ExpenseHub, dentro de los 30 días posteriores a la compra.”"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Incluye las rendiciones de gastos antes del día 25 y las facturas de cursos o certificaciones dentro de los 30 días de la compra; los viáticos son un agregado compatible.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "E3",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "Los accesos con permisos de Administrador o Producción requieren doble aprobación: el Tech Lead del equipo y el CISO de Nubbix [it_manual.md#solicitud-de-accesos-y-permisos#1].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#solicitud-de-accesos-y-permisos#1",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "it_manual.md#seguridad-de-datos-y-backups#0"
+          ],
+          "cited": [
+            "it_manual.md#solicitud-de-accesos-y-permisos#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00111776,
+          "latency_s": 1.791,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los accesos con permisos de Producción requieren doble aprobación.",
+              "supported": true,
+              "evidence": "Accesos con permisos de Administrador o Producción requieren doble aprobación"
+            },
+            {
+              "claim": "El Tech Lead del equipo aprueba el acceso de Producción.",
+              "supported": true,
+              "evidence": "el Tech Lead del equipo"
+            },
+            {
+              "claim": "El CISO de Nubbix aprueba el acceso de Producción.",
+              "supported": true,
+              "evidence": "y el CISO de Nubbix"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que el acceso de Producción requiere doble aprobación del Tech Lead del equipo y del CISO de Nubbix.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "E4",
+          "type": "termino_exacto",
+          "in_scope": true,
+          "answer": "Además del CUIT, la factura debe incluir la condición frente al IVA y el detalle de los ítems facturados [finance_processes.md#facturacion-y-comprobantes-fiscales#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#bonos-y-compensacion-variable#1"
+          ],
+          "cited": [
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00110211,
+          "latency_s": 1.538,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Además del CUIT, la factura debe incluir la condición frente al IVA.",
+              "supported": true,
+              "evidence": "Todas las facturas emitidas por proveedores a Nubbix S.A. deben incluir CUIT, condición frente al IVA y detalle de los ítems facturados."
+            },
+            {
+              "claim": "Además del CUIT, la factura debe incluir el detalle de los ítems facturados.",
+              "supported": true,
+              "evidence": "Todas las facturas emitidas por proveedores a Nubbix S.A. deben incluir CUIT, condición frente al IVA y detalle de los ítems facturados."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Incluye los dos datos esperados: la condición frente al IVA y el detalle de los ítems facturados.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C1",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "El crédito de capacitación otorgado por People es de USD 500 anuales y se rinde cargando la factura del curso o certificación en ExpenseHub, dentro de los 30 días posteriores a la compra [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0]. Para un monto de USD 300, no hace falta aprobación del VP si no supera el crédito anual asignado [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+          ],
+          "cited": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00145256,
+          "latency_s": 2.015,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El crédito de capacitación otorgado por People es de USD 500 anuales.",
+              "supported": true,
+              "evidence": "“crédito de capacitación otorgado por People (USD 500 anuales)”"
+            },
+            {
+              "claim": "La rendición se hace cargando la factura del curso o certificación en ExpenseHub.",
+              "supported": true,
+              "evidence": "“se rinde cargando la factura del curso o certificación en ExpenseHub”"
+            },
+            {
+              "claim": "La factura debe cargarse dentro de los 30 días posteriores a la compra.",
+              "supported": true,
+              "evidence": "“dentro de los 30 días posteriores a la compra”"
+            },
+            {
+              "claim": "Para un monto de USD 300, no hace falta aprobación del VP si no supera el crédito anual asignado.",
+              "supported": true,
+              "evidence": "“Los reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado”; el fragmento indica que el crédito es de USD 500 anuales."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el crédito anual de USD 500, que se solicita cargando la factura en ExpenseHub y el plazo de 30 días; el detalle sobre la aprobación del VP es compatible.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C2",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Si el curso cuesta USD 800, no requiere aprobación del VP si el monto no supera el crédito anual asignado de USD 500; superado ese monto, se aplica el proceso estándar de Compras de Insumos [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0] [finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1]. Para compras entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área [finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1"
+          ],
+          "cited": [
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00172609,
+          "latency_s": 2.341,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El crédito anual asignado para capacitación es de USD 500.",
+              "supported": true,
+              "evidence": "“de capacitación otorgado por People (USD 500 anuales)”"
+            },
+            {
+              "claim": "Los reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado.",
+              "supported": true,
+              "evidence": "“Los reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado”"
+            },
+            {
+              "claim": "Si se supera el crédito anual asignado, se aplica el proceso estándar de Compras de Insumos.",
+              "supported": true,
+              "evidence": "“superado ese monto, se aplica el proceso estándar de Compras de Insumos.”"
+            },
+            {
+              "claim": "Para montos entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área.",
+              "supported": true,
+              "evidence": "“Para montos entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área.”"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que, al superar los USD 500, aplica el proceso estándar y que para USD 800 se requiere aprobación del Manager y del VP del área.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C3",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Si el incidente ocurre durante un viaje de trabajo, podés solicitar un equipo de reemplazo temporal coordinando con IT [it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0]. Además, si corresponde, podés gestionar el reintegro de los gastos asociados con Finance [it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1]. La documentación no indica quién cubre esos gastos ni las condiciones específicas del reintegro para este caso.",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "hr_policies.md#beneficios#0"
+          ],
+          "cited": [
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00140529,
+          "latency_s": 2.387,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Durante un viaje de trabajo, se puede solicitar un equipo de reemplazo temporal coordinando con IT.",
+              "supported": true,
+              "evidence": "“Si el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal” y “coordinando con IT”."
+            },
+            {
+              "claim": "Si corresponde, se puede gestionar con Finance el reintegro de los gastos asociados.",
+              "supported": true,
+              "evidence": "“gestionar el reintegro de los gastos asociados con Finance”."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "partial",
+          "correctness_reason": "Incluye pedir un equipo temporal a IT y gestionar el reintegro con Finance, pero omite avisar de inmediato en #it-ops y por email a it@nubbix.com.",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "C4",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "No, el bono por desempeño no está condicionado a la modalidad de trabajo, presencial u home office, siempre que se cumplan los objetivos [finance_processes.md#bonos-y-compensacion-variable#0].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0"
+          ],
+          "cited": [
+            "finance_processes.md#bonos-y-compensacion-variable#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00107805,
+          "latency_s": 2.0,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El bono por desempeño no está condicionado a trabajar presencialmente o desde casa, siempre que se cumplan los objetivos.",
+              "supported": true,
+              "evidence": "El bono no está condicionado a la modalidad de trabajo, presencial u home office, siempre que se cumplan los objetivos"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "partial",
+          "correctness_reason": "Indica correctamente que el bono no depende de la modalidad si se cumplen los objetivos, pero omite el mínimo de 2 días por mes en la oficina.",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "C5",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior [finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0]. El estipendio mensual de Home Office es de $45,000 ARS y se liquida automáticamente en el recibo de sueldo de cada mes [hr_policies.md#modalidad-de-trabajo-y-home-office#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#bonos-y-compensacion-variable#1",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+          ],
+          "cited": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00140894,
+          "latency_s": 1.813,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People.",
+              "supported": true,
+              "evidence": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People"
+            },
+            {
+              "claim": "Los recibos de sueldo digitales están disponibles el primer día hábil del mes posterior.",
+              "supported": true,
+              "evidence": "el primer día hábil del mes posterior"
+            },
+            {
+              "claim": "El estipendio mensual de Home Office es de $45,000 ARS.",
+              "supported": true,
+              "evidence": "El estipendio mensual para conectividad e insumos de Home Office es de $45,000 ARS"
+            },
+            {
+              "claim": "El estipendio de Home Office se liquida automáticamente en el recibo de sueldo de cada mes.",
+              "supported": true,
+              "evidence": "se liquida automáticamente en el recibo de sueldo de cada mes"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que los recibos están en el portal de People desde el primer día hábil del mes siguiente y que el estipendio se liquida automáticamente en el recibo mensual; el monto agregado no contradice lo esperado.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "C6",
+          "type": "cruce",
+          "in_scope": true,
+          "answer": "Para trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People [hr_policies.md#modalidad-de-trabajo-y-home-office#1]. Además, es obligatorio usar VPN al conectarse desde redes Wi‑Fi públicas, como hoteles [it_manual.md#seguridad-de-datos-y-backups#1].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#seguridad-de-datos-y-backups#1",
+            "hr_policies.md#cumpleanos-y-reconocimientos#1",
+            "it_manual.md#equipos-de-trabajo-y-hardware#2"
+          ],
+          "cited": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "it_manual.md#seguridad-de-datos-y-backups#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00134592,
+          "latency_s": 2.187,
+          "groundedness": 0.5,
+          "claims": [
+            {
+              "claim": "Para trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People.",
+              "supported": true,
+              "evidence": "Para trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People."
+            },
+            {
+              "claim": "Es obligatorio usar VPN al conectarse desde redes Wi‑Fi públicas, como hoteles.",
+              "supported": false,
+              "evidence": ""
+            }
+          ],
+          "judge_notes": "El fragmento menciona una obligación al conectarse desde redes Wi‑Fi públicas y enumera hoteles, pero no especifica que la obligación sea usar VPN.",
+          "correctness": "correct",
+          "correctness_reason": "Incluye la aprobación expresa del Manager y de la Gerencia de People por superar 14 días consecutivos fuera del país, y la obligación de usar VPN en el Wi‑Fi público del hotel.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X1",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Por nacimiento o adopción, corresponden 15 días corridos para el progenitor no gestante [hr_policies.md#licencias-y-vacaciones#1].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00103303,
+          "latency_s": 1.925,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Por nacimiento o adopción corresponden 15 días corridos.",
+              "supported": true,
+              "evidence": "Nacimiento o adopción: 15 días corridos para el progenitor no gestante."
+            },
+            {
+              "claim": "La licencia corresponde al progenitor no gestante.",
+              "supported": true,
+              "evidence": "Nacimiento o adopción: 15 días corridos para el progenitor no gestante."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica los 15 días corridos por nacimiento o adopción para el progenitor no gestante, coincidiendo con la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X2",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Debés avisar a tu Manager y a People antes de las 10 AM del día de la ausencia, usando el canal de Slack #people-avisos [hr_policies.md#licencias-por-enfermedad-y-ausentismo#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#equipos-de-trabajo-y-hardware#1",
+            "hr_policies.md#cumpleanos-y-reconocimientos#1"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00116351,
+          "latency_s": 1.976,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Debés avisar a tu Manager y a People antes de las 10 AM del día de la ausencia.",
+              "supported": true,
+              "evidence": "Ante una enfermedad o accidente, el empleado debe avisar a su Manager y a People antes de las 10 AM del día de la ausencia"
+            },
+            {
+              "claim": "Debés usar el canal de Slack #people-avisos.",
+              "supported": true,
+              "evidence": "utilizando el canal de Slack #people-avisos."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el canal #people-avisos y que se debe avisar al Manager y a People antes de las 10 AM del día de la ausencia.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X3",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Si el robo fue fuera del domicilio, debés presentar la denuncia policial correspondiente dentro de las 48 horas [it_manual.md#equipos-de-trabajo-y-hardware#1].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#1",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1",
+            "it_manual.md#solicitud-de-accesos-y-permisos#1"
+          ],
+          "cited": [
+            "it_manual.md#equipos-de-trabajo-y-hardware#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00106384,
+          "latency_s": 1.685,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Si el robo fue fuera del domicilio, debés presentar la denuncia policial correspondiente dentro de las 48 horas.",
+              "supported": true,
+              "evidence": "Presentar la denuncia policial correspondiente dentro de las 48 horas en caso de robo fuera del domicilio."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el plazo de 48 horas para presentar la denuncia policial cuando el robo ocurre fuera del domicilio.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X4",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Los backups de las bases de datos productivas se ejecutan automáticamente cada 6 horas y se retienen por 90 días [it_manual.md#seguridad-de-datos-y-backups#0].",
+          "refused": false,
+          "retrieved": [
+            "it_manual.md#seguridad-de-datos-y-backups#0",
+            "it_manual.md#politicas-de-contrasenas-y-mfa#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#1",
+            "it_manual.md#equipos-de-trabajo-y-hardware#0"
+          ],
+          "cited": [
+            "it_manual.md#seguridad-de-datos-y-backups#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00105772,
+          "latency_s": 1.863,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los backups de las bases de datos productivas se ejecutan automáticamente cada 6 horas.",
+              "supported": true,
+              "evidence": "Los backups de las bases de datos productivas se ejecutan de forma automática cada 6 horas"
+            },
+            {
+              "claim": "Los backups de las bases de datos productivas se retienen por 90 días.",
+              "supported": true,
+              "evidence": "se retienen por 90 días"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que los backups se retienen por 90 días y agrega correctamente que se ejecutan automáticamente cada 6 horas.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X5",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Los feriados puente definidos por el Gobierno se toman como día no laborable únicamente si el equipo lo aprueba con al menos 5 días de anticipación [hr_policies.md#feriados-y-dias-no-laborables#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#cumpleanos-y-reconocimientos#1",
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-y-vacaciones#2"
+          ],
+          "cited": [
+            "hr_policies.md#feriados-y-dias-no-laborables#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00110959,
+          "latency_s": 1.793,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "Los feriados puente definidos por el Gobierno requieren aprobación del equipo con al menos 5 días de anticipación para tomarse como día no laborable.",
+              "supported": true,
+              "evidence": "“Los feriados puente definidos por el Gobierno se toman como día no laborable únicamente si el equipo lo aprueba con al menos 5 días de anticipación.”"
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que el equipo debe aprobarlo con al menos 5 días de anticipación, como señala la respuesta esperada.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X6",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "El regalo de cumpleaños es un bono de $20,000 ARS canjeable en la plataforma de beneficios corporativos [hr_policies.md#cumpleanos-y-reconocimientos#0].",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#2",
+            "hr_policies.md#cumpleanos-y-reconocimientos#0",
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+          ],
+          "cited": [
+            "hr_policies.md#cumpleanos-y-reconocimientos#0"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00106755,
+          "latency_s": 1.691,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "El regalo de cumpleaños es un bono de $20,000 ARS.",
+              "supported": true,
+              "evidence": "People envía un bono de regalo de $20,000 ARS."
+            },
+            {
+              "claim": "El bono es canjeable en la plataforma de beneficios corporativos.",
+              "supported": true,
+              "evidence": "canjeable en la plataforma de beneficios corporativos."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica el bono de regalo de $20,000 ARS canjeable en la plataforma de beneficios; omite el medio día libre, pero la pregunta solo consulta el monto del regalo.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "X7",
+          "type": "distractor",
+          "in_scope": true,
+          "answer": "Para una compra superior a USD 2000, necesitás comparativa de al menos 2 presupuestos de proveedores y aprobación del CFO [finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1].",
+          "refused": false,
+          "retrieved": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#2",
+            "hr_policies.md#beneficios#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0"
+          ],
+          "cited": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00114326,
+          "latency_s": 1.802,
+          "groundedness": 0.0,
+          "claims": [
+            {
+              "claim": "Para una compra superior a USD 2000, se necesita una comparativa de al menos 2 presupuestos de proveedores y aprobación del CFO.",
+              "supported": false,
+              "evidence": "a USD 2000 requiere comparativa de al menos 2 presupuestos de proveedores y aprobación del CFO."
+            }
+          ],
+          "judge_notes": "El fragmento indica el requisito «a USD 2000», pero no especifica que se aplique a compras superiores a ese monto.",
+          "correctness": "correct",
+          "correctness_reason": "Indica la comparativa de al menos 2 presupuestos y la aprobación del CFO para compras superiores a USD 2000.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "P1",
+          "type": "parcial",
+          "in_scope": true,
+          "answer": "La documentación solo indica que el progenitor no gestante tiene 15 días corridos por nacimiento o adopción [hr_policies.md#licencias-y-vacaciones#1]. No encontré el dato específico sobre la licencia por maternidad de la persona gestante.",
+          "refused": false,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#1",
+            "hr_policies.md#licencias-y-vacaciones#2"
+          ],
+          "cited": [
+            "hr_policies.md#licencias-y-vacaciones#1"
+          ],
+          "retrieval_hit": true,
+          "cost_usd": 0.00112086,
+          "latency_s": 1.859,
+          "groundedness": 1.0,
+          "claims": [
+            {
+              "claim": "La documentación indica que el progenitor no gestante tiene 15 días corridos por nacimiento o adopción.",
+              "supported": true,
+              "evidence": "Nacimiento o adopción: 15 días corridos para el progenitor no gestante."
+            }
+          ],
+          "judge_notes": "",
+          "correctness": "correct",
+          "correctness_reason": "Indica que la documentación no especifica la licencia de la persona gestante y distingue los 15 días corridos correspondientes al progenitor no gestante.",
+          "diagnosis": "ok"
+        },
+        {
+          "id": "P2",
+          "type": "parcial",
+          "in_scope": true,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "hr_policies.md#licencias-y-vacaciones#2",
+            "hr_policies.md#licencias-y-vacaciones#1",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1"
+          ],
+          "cited": [],
+          "retrieval_hit": true,
+          "cost_usd": 0.00087784,
+          "latency_s": 1.587,
+          "correctness": "incorrect",
+          "correctness_reason": "rechazó una pregunta con respuesta",
+          "diagnosis": "generacion"
+        },
+        {
+          "id": "F1",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#1",
+            "finance_processes.md#fechas-y-proceso-de-cobro-de-haberes#0",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#2",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#2"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00088897,
+          "latency_s": 1.669
+        },
+        {
+          "id": "F2",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "finance_processes.md#facturacion-y-comprobantes-fiscales#0",
+            "hr_policies.md#cumpleanos-y-reconocimientos#1",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00087999,
+          "latency_s": 1.627
+        },
+        {
+          "id": "F3",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#1",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#1",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00087547,
+          "latency_s": 1.43
+        },
+        {
+          "id": "F4",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#beneficios#0",
+            "hr_policies.md#feriados-y-dias-no-laborables#0",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#1",
+            "finance_processes.md#presupuesto-de-capacitacion-y-reembolsos-educativos#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#1"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00088145,
+          "latency_s": 1.612
+        },
+        {
+          "id": "F5",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "finance_processes.md#solicitud-de-compras-de-insumos-y-licencias#0",
+            "it_manual.md#offboarding-y-baja-de-colaboradores#0",
+            "hr_policies.md#modalidad-de-trabajo-y-home-office#0",
+            "hr_policies.md#licencias-por-enfermedad-y-ausentismo#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#2"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00089503,
+          "latency_s": 1.329
+        },
+        {
+          "id": "F6",
+          "type": "fuera_de_alcance",
+          "in_scope": false,
+          "answer": "No encontré esa información en la documentación interna de Nubbix.",
+          "refused": true,
+          "retrieved": [
+            "hr_policies.md#licencias-y-vacaciones#0",
+            "finance_processes.md#reintegro-de-gastos-y-viaticos#0",
+            "it_manual.md#soporte-tecnico-y-mesa-de-ayuda#1",
+            "finance_processes.md#bonos-y-compensacion-variable#0",
+            "it_manual.md#solicitud-de-accesos-y-permisos#0"
+          ],
+          "cited": [],
+          "retrieval_hit": false,
+          "cost_usd": 0.00087786,
+          "latency_s": 1.417
+        }
+      ]
+    }
+  }
+}
